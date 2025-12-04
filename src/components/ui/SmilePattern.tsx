@@ -89,7 +89,7 @@ const SmilePattern = ({
     </svg>;
   if (variant === "single") {
     return <div className={cn("inline-flex items-center justify-center", className)}>
-        <SmileArc />
+        
       </div>;
   }
   if (variant === "sequence") {

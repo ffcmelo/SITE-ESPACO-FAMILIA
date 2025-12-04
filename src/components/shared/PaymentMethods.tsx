@@ -1,34 +1,25 @@
 import { Banknote, Smartphone, CreditCard, FileText, Star } from "lucide-react";
 import SmilePattern from "@/components/ui/SmilePattern";
-
 const PaymentMethods = () => {
-  const paymentOptions = [
-    {
-      icon: Banknote,
-      title: "Dinheiro",
-      description: "Pagamento à vista",
-    },
-    {
-      icon: Smartphone,
-      title: "PIX",
-      description: "Pagamento instantâneo",
-    },
-    {
-      icon: CreditCard,
-      title: "Cartão de Crédito",
-      description: "Em até 20x",
-    },
-  ];
-
-  return (
-    <section id="formas-pagamento" className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
+  const paymentOptions = [{
+    icon: Banknote,
+    title: "Dinheiro",
+    description: "Pagamento à vista"
+  }, {
+    icon: Smartphone,
+    title: "PIX",
+    description: "Pagamento instantâneo"
+  }, {
+    icon: CreditCard,
+    title: "Cartão de Crédito",
+    description: "Em até 20x"
+  }];
+  return <section id="formas-pagamento" className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-8 left-8 opacity-20">
         <SmilePattern variant="single" color="primary" size="lg" />
       </div>
-      <div className="absolute bottom-8 right-8 opacity-20">
-        <SmilePattern variant="single" color="accent" size="lg" />
-      </div>
+      
 
       <div className="container mx-auto px-4">
         {/* Header */}
@@ -46,11 +37,7 @@ const PaymentMethods = () => {
         <div className="max-w-4xl mx-auto">
           {/* Regular payment options */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {paymentOptions.map((option, index) => (
-              <div
-                key={index}
-                className="bg-card rounded-2xl p-6 text-center shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-border/50"
-              >
+            {paymentOptions.map((option, index) => <div key={index} className="bg-card rounded-2xl p-6 text-center shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-border/50">
                 <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <option.icon className="w-8 h-8 text-primary" />
                 </div>
@@ -60,8 +47,7 @@ const PaymentMethods = () => {
                 <p className="text-foreground/70">
                   {option.description}
                 </p>
-              </div>
-            ))}
+              </div>)}
           </div>
 
           {/* Highlighted Boleto Option */}
@@ -103,8 +89,6 @@ const PaymentMethods = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default PaymentMethods;
