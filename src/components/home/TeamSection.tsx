@@ -1,6 +1,6 @@
 import { Instagram, Linkedin } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
-
+import SmilePattern from "@/components/ui/SmilePattern";
 const team = [
   {
     name: "Dr. Ricardo Santos",
@@ -45,7 +45,8 @@ const TeamSection = () => {
     <section id="equipe" className="relative py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <SmilePattern variant="sequence" color="secondary" count={5} size="sm" opacity={0.5} className="justify-center mb-6" />
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
             Conheça Nossos <span className="text-accent">Especialistas</span>
           </h2>

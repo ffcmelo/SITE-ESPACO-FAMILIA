@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send, Phone, Mail, MapPin } from "lucide-react";
+import SmilePattern from "@/components/ui/SmilePattern";
 
 const ContactSection = () => {
   const { toast } = useToast();
@@ -43,6 +44,9 @@ const ContactSection = () => {
   return (
     <section id="contato" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
+        {/* Smile Divider */}
+        <SmilePattern variant="divider" color="accent" count={3} size="md" className="max-w-lg mx-auto mb-16" />
+        
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
           {/* Contact Info */}
           <div className="space-y-8">
@@ -79,10 +83,10 @@ const ContactSection = () => {
                 <div>
                   <h4 className="font-heading text-primary">E-mail</h4>
                   <a
-                    href="mailto:contato@odontovida.com.br"
+                    href="mailto:contato@espacofamilia.com.br"
                     className="font-body text-foreground/70 hover:text-accent transition-colors"
                   >
-                    contato@odontovida.com.br
+                    contato@espacofamilia.com.br
                   </a>
                 </div>
               </div>

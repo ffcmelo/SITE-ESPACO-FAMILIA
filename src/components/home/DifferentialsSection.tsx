@@ -7,6 +7,7 @@ import {
   Clock,
 } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
+import SmilePattern from "@/components/ui/SmilePattern";
 
 const differentials = [
   {
@@ -52,14 +53,15 @@ const DifferentialsSection = () => {
     <section id="diferenciais" className="relative py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
             Por que escolher a <span className="text-accent">Espaço Família</span>?
           </h2>
-          <p className="font-body text-foreground/70">
+          <p className="font-body text-foreground/70 mb-6">
             Combinamos excelência técnica com um atendimento acolhedor para
             proporcionar a melhor experiência em cuidados odontológicos.
           </p>
+          <SmilePattern variant="divider" color="secondary" count={3} size="sm" className="max-w-md mx-auto" />
         </div>
 
         {/* Grid */}

@@ -1,4 +1,5 @@
 import { Cpu, Shield, Award, CheckCircle } from "lucide-react";
+import SmilePattern from "@/components/ui/SmilePattern";
 
 const differentials = [
   {
@@ -33,8 +34,11 @@ const differentials = [
 
 const ImplantDifferentials = () => {
   return (
-    <section className="py-20 lg:py-32 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section className="relative py-20 lg:py-32 bg-muted/30 overflow-hidden">
+      {/* Scattered Smile Pattern */}
+      <SmilePattern variant="scattered" color="accent" count={4} size="sm" opacity={0.1} />
+      
+      <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
