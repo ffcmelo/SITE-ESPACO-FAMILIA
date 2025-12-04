@@ -89,10 +89,8 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-heading text-primary">Endereço</h4>
-                  <p className="font-body text-foreground/70">Av. das Américas, 1000
-Barra da Tijuca - Rio de Janeiro/RJ
-Cep: 23050-290<br />
-                    Barra da Tijuca - Rio de Janeiro/RJ
+                  <p className="font-body text-foreground/70">Rua Agostinho Coelho, 99a sala 604 Campo Grande - Rio de Janeiro/RJ Cep: 23050-290<br />
+                    Campo Grande- Rio de Janeiro/RJ
                   </p>
                 </div>
               </div>
