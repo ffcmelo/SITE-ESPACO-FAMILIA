@@ -44,16 +44,33 @@ const SmilePattern = ({
     strokeWidth
   } = sizeMap[size];
 
-  // Single smile arc SVG - matches the Espaço Família logo smile
+  // Single smile arc SVG - matches EXACTLY the Espaço Família logo smile
+  // This is the ONLY permitted smile pattern - do not modify this shape
   const SmileArc = ({
     className: arcClassName
   }: {
     className?: string;
-  }) => <svg width={width} height={height} viewBox="0 0 40 14" fill="none" className={cn(colorMap[color], arcClassName)} style={{
-    opacity
-  }}>
-      <path d="M3 4 Q20 16 37 4" strokeWidth={strokeWidth} strokeLinecap="round" fill="none" />
-    </svg>;
+  }) => (
+    <svg 
+      width={width} 
+      height={height * 1.5} 
+      viewBox="0 0 100 60" 
+      fill="none" 
+      className={cn(arcClassName)} 
+      style={{ opacity }}
+    >
+      {/* Exact smile from brand identity - U-shape with left serif */}
+      <path 
+        d="M 10 5 L 10 15 Q 10 45 50 50 Q 90 45 90 15" 
+        stroke="currentColor"
+        strokeWidth={strokeWidth * 2}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+        className={colorMap[color].replace('stroke-', 'text-')}
+      />
+    </svg>
+  );
   if (variant === "single") {
     return <div className={cn("inline-flex", className)}>
         <SmileArc />
