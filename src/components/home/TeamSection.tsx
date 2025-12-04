@@ -57,18 +57,7 @@ const TeamSection = () => {
               <div className="h-1 bg-secondary" />
 
               {/* Image */}
-              <div className="relative overflow-hidden">
-                <img src={member.image} alt={member.name} className="w-full h-64 object-cover object-[center_30%] group-hover:scale-105 transition-transform duration-500" />
-                {/* Overlay with social links */}
-                <div className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4 items-end justify-end flex flex-col">
-                  <a href={member.instagram} className="w-10 h-10 rounded-full bg-primary-foreground/20 flex items-center justify-center hover:bg-secondary transition-colors" aria-label={`Instagram de ${member.name}`}>
-                    <Instagram className="w-5 h-5 text-primary-foreground" />
-                  </a>
-                  <a href={member.linkedin} className="w-10 h-10 rounded-full bg-primary-foreground/20 flex items-center justify-center hover:bg-secondary transition-colors" aria-label={`LinkedIn de ${member.name}`}>
-                    <Linkedin className="w-5 h-5 text-primary-foreground" />
-                  </a>
-                </div>
-              </div>
+              
 
               {/* Content */}
               <div className="p-6">
