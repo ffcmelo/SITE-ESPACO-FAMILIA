@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Play, Pause } from "lucide-react";
 import { useState, useRef } from "react";
+import WaveDecoration from "@/components/ui/WaveDecoration";
 
 const HeroSection = () => {
   const [isPlaying, setIsPlaying] = useState(true);
@@ -85,11 +86,14 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-24 left-1/2 -translate-x-1/2 animate-float">
+      <div className="absolute bottom-24 left-1/2 -translate-x-1/2 animate-float z-10">
         <div className="w-6 h-10 border-2 border-primary-foreground/50 rounded-full flex justify-center pt-2">
           <div className="w-1.5 h-3 bg-primary-foreground/50 rounded-full animate-pulse" />
         </div>
       </div>
+
+      {/* Wave Decoration */}
+      <WaveDecoration variant="bottom" color="background" />
     </section>
   );
 };

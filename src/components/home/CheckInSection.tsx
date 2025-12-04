@@ -5,6 +5,7 @@ import {
   Target,
   Smartphone,
 } from "lucide-react";
+import WaveDecoration from "@/components/ui/WaveDecoration";
 
 const benefits = [
   {
@@ -31,7 +32,7 @@ const benefits = [
 
 const CheckInSection = () => {
   return (
-    <section className="py-20 lg:py-32 bg-muted/30">
+    <section className="relative py-20 lg:py-32 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content */}
@@ -47,7 +48,7 @@ const CheckInSection = () => {
             </div>
 
             <p className="font-body text-foreground/70 leading-relaxed text-lg">
-              Na OdontoVida, valorizamos seu tempo. Com nosso sistema de
+              Na Espaço Família, valorizamos seu tempo. Com nosso sistema de
               check-in digital, você preenche questionários de saúde e
               preferências antes mesmo de chegar à clínica.
             </p>
@@ -96,6 +97,9 @@ const CheckInSection = () => {
           </div>
         </div>
       </div>
+      
+      {/* Wave Decoration */}
+      <WaveDecoration variant="bottom" color="background" />
     </section>
   );
 };

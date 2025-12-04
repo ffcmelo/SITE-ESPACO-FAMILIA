@@ -6,6 +6,7 @@ import {
   Award,
   Clock,
 } from "lucide-react";
+import WaveDecoration from "@/components/ui/WaveDecoration";
 
 const differentials = [
   {
@@ -48,12 +49,12 @@ const differentials = [
 
 const DifferentialsSection = () => {
   return (
-    <section id="diferenciais" className="py-20 lg:py-32 bg-background">
+    <section id="diferenciais" className="relative py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
-            Por que escolher a <span className="text-accent">OdontoVida</span>?
+            Por que escolher a <span className="text-accent">Espaço Família</span>?
           </h2>
           <p className="font-body text-foreground/70">
             Combinamos excelência técnica com um atendimento acolhedor para
@@ -82,6 +83,9 @@ const DifferentialsSection = () => {
           ))}
         </div>
       </div>
+      
+      {/* Wave Decoration */}
+      <WaveDecoration variant="bottom" color="primary" className="opacity-10" />
     </section>
   );
 };
