@@ -17,7 +17,7 @@ const team = [{
   cro: "CRO-RJ 23456",
   bio: "Referência em ortodontia estética, especializada em alinhadores invisíveis.",
   image: ceoPhoto,
-  imagePosition: "center 5%",
+  imagePosition: "center top",
   instagram: "#",
   linkedin: "#"
 }, {
