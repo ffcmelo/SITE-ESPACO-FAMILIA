@@ -1,7 +1,7 @@
 import { Instagram, Linkedin } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
 import SmilePattern from "@/components/ui/SmilePattern";
-import teamMemberImage from "@/assets/team-member.jpg";
+import ceoPhoto from "@/assets/ceo-photo.jpg";
 const team = [{
   name: "Dr. Ricardo Santos",
   specialty: "Implantodontia e Cirurgia",
@@ -15,7 +15,7 @@ const team = [{
   specialty: "Ortodontia",
   cro: "CRO-RJ 23456",
   bio: "Referência em ortodontia estética, especializada em alinhadores invisíveis.",
-  image: teamMemberImage,
+  image: ceoPhoto,
   instagram: "#",
   linkedin: "#"
 }, {
@@ -58,7 +58,7 @@ const TeamSection = () => {
 
               {/* Image */}
               <div className="relative overflow-hidden">
-                <img src={member.image} alt={member.name} className="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                <img src={member.image} alt={member.name} className="w-full h-64 object-cover object-[center_30%] group-hover:scale-105 transition-transform duration-500" />
                 {/* Overlay with social links */}
                 <div className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4 items-end justify-end flex flex-col">
                   <a href={member.instagram} className="w-10 h-10 rounded-full bg-primary-foreground/20 flex items-center justify-center hover:bg-secondary transition-colors" aria-label={`Instagram de ${member.name}`}>
