@@ -10,6 +10,7 @@ import ImplantDifferentials from "@/components/implants/ImplantDifferentials";
 import ImplantFAQ from "@/components/implants/ImplantFAQ";
 import ImplantTestimonials from "@/components/implants/ImplantTestimonials";
 import ImplantCTA from "@/components/implants/ImplantCTA";
+import PaymentMethods from "@/components/shared/PaymentMethods";
 
 const Implantes = () => {
   return (
@@ -23,6 +24,7 @@ const Implantes = () => {
         <BeforeAfter />
         <ImplantDifferentials />
         <ImplantFAQ />
+        <PaymentMethods />
         <ImplantTestimonials />
         <ImplantCTA />
       </main>

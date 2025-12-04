@@ -8,6 +8,7 @@ import TreatmentPlanSection from "@/components/home/TreatmentPlanSection";
 import TeamSection from "@/components/home/TeamSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import ContactSection from "@/components/home/ContactSection";
+import PaymentMethods from "@/components/shared/PaymentMethods";
 
 const Index = () => {
   return (
@@ -20,6 +21,7 @@ const Index = () => {
         <TreatmentPlanSection />
         <TeamSection />
         <TestimonialsSection />
+        <PaymentMethods />
         <ContactSection />
       </main>
       <Footer />
