@@ -94,7 +94,7 @@ const SmilePattern = ({
   }
   if (variant === "sequence") {
     return <div className={cn("flex items-center justify-center gap-3 md:gap-5", className)}>
-        {[...Array(count)].map((_, i) => {})}
+        {[...Array(count)].map((_, i) => <SmileArc key={i} />)}
       </div>;
   }
   if (variant === "divider") {
