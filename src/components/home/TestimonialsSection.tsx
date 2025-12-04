@@ -4,32 +4,68 @@ import { Button } from "@/components/ui/button";
 
 const testimonials = [
   {
-    name: "Maria Silva",
-    text: "Fiz meu implante na Espaço Família e foi a melhor decisão! A equipe é super atenciosa e os profissionais são excepcionais. Recomendo de olhos fechados!",
+    name: "Ana Lucia Gitahy",
+    text: "Ótima",
     rating: 5,
-    date: "Novembro 2024",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+    date: "Há 5 dias",
+    initial: "A",
+    avatarColor: "bg-pink-500",
   },
   {
-    name: "João Pereira",
-    text: "O check-in digital facilitou muito minha vida. Cheguei na clínica e já estava tudo pronto. Atendimento impecável e ambiente muito acolhedor.",
+    name: "Anderson",
+    text: "Ambiente familiar e aconchegante, profissionais competentes e atenciosos. Adorei a clínica!",
     rating: 5,
-    date: "Outubro 2024",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+    date: "Há 1 semana",
+    initial: "A",
+    avatarColor: "bg-blue-500",
   },
   {
-    name: "Ana Beatriz",
-    text: "Minha filha tinha muito medo de dentista, mas a Dra. Ana Paula conquistou ela logo na primeira consulta. Agora ela adora ir às consultas!",
+    name: "Márcia Gonçalves",
+    text: "Ótimo atendimento, sempre saio satisfeita. A equipe é muito atenciosa e competente. Recomendo!",
     rating: 5,
-    date: "Setembro 2024",
-    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80",
+    date: "Há 2 semanas",
+    initial: "M",
+    avatarColor: "bg-purple-500",
   },
   {
-    name: "Carlos Eduardo",
-    text: "Finalizei meu tratamento ortodôntico e estou muito satisfeito com o resultado. A Dra. Mariana é uma excelente profissional, muito dedicada.",
+    name: "Kelvyn Nascimento",
+    text: "Atendimento sempre muito bom. Parabéns a toda equipe!",
     rating: 5,
-    date: "Agosto 2024",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    date: "Há 3 semanas",
+    initial: "K",
+    avatarColor: "bg-green-500",
+  },
+  {
+    name: "José Vilar",
+    text: "Muito bom atendimento! Profissionais excelentes e atenciosos.",
+    rating: 5,
+    date: "Há 1 mês",
+    initial: "J",
+    avatarColor: "bg-orange-500",
+  },
+  {
+    name: "Jonatas Nascimento",
+    text: "Atendimento excepcional! Muito satisfeito com o tratamento.",
+    rating: 5,
+    date: "Há 1 mês",
+    initial: "J",
+    avatarColor: "bg-teal-500",
+  },
+  {
+    name: "Marcia dos Santos",
+    text: "Excelente clínica! Profissionais muito competentes e ambiente muito agradável.",
+    rating: 5,
+    date: "Há 2 meses",
+    initial: "M",
+    avatarColor: "bg-rose-500",
+  },
+  {
+    name: "Rosana Alves",
+    text: "Maravilhoso! Atendimento de primeira qualidade. Super recomendo!",
+    rating: 5,
+    date: "Há 2 meses",
+    initial: "R",
+    avatarColor: "bg-indigo-500",
   },
 ];
 
@@ -55,6 +91,15 @@ const TestimonialsSection = () => {
             O Que Nossos Pacientes{" "}
             <span className="text-accent">Dizem</span>
           </h2>
+          <div className="flex items-center justify-center gap-2 mb-4">
+            <div className="flex gap-0.5">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-5 h-5 fill-secondary text-secondary" />
+              ))}
+            </div>
+            <span className="font-heading text-primary text-lg">4,9</span>
+            <span className="font-body text-foreground/60 text-sm">(527 avaliações no Google)</span>
+          </div>
           <p className="font-body text-foreground/70">
             A satisfação dos nossos pacientes é nossa maior recompensa.
           </p>
@@ -68,13 +113,13 @@ const TestimonialsSection = () => {
             <Quote className="absolute top-8 left-8 w-12 h-12 text-secondary/30" />
 
             <div className="flex flex-col md:flex-row gap-8 items-center">
-              {/* Image */}
+              {/* Avatar with Initial */}
               <div className="flex-shrink-0">
-                <img
-                  src={testimonials[currentIndex].image}
-                  alt={testimonials[currentIndex].name}
-                  className="w-24 h-24 rounded-full object-cover border-4 border-secondary"
-                />
+                <div
+                  className={`w-24 h-24 rounded-full flex items-center justify-center text-white text-3xl font-bold border-4 border-secondary ${testimonials[currentIndex].avatarColor}`}
+                >
+                  {testimonials[currentIndex].initial}
+                </div>
               </div>
 
               {/* Content */}
