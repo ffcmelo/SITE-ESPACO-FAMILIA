@@ -117,15 +117,15 @@ const HeroSection = () => {
         <ChevronRight className="w-5 h-5 md:w-6 md:h-6 text-primary-foreground" />
       </button>
 
-      {/* Content */}
+      {/* Content with Glass Effect */}
       <div className="relative z-10 container mx-auto px-4 text-center">
-        <div className="max-w-4xl mx-auto space-y-8">
-          <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-primary-foreground leading-tight animate-fade-in">
+        <div className="max-w-4xl mx-auto space-y-8 backdrop-blur-md bg-white/10 border border-white/20 rounded-3xl p-8 md:p-12 shadow-2xl">
+          <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-primary-foreground leading-tight animate-fade-in drop-shadow-lg">
             Seu sorriso merece o{" "}
-            <span className="text-secondary">melhor cuidado</span>
+            <span className="text-secondary drop-shadow-md">melhor cuidado</span>
           </h1>
           <p
-            className="font-body text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto animate-fade-in"
+            className="font-body text-lg md:text-xl text-primary-foreground/95 max-w-2xl mx-auto animate-fade-in drop-shadow-md"
             style={{ animationDelay: "0.2s" }}
           >
             Odontologia humanizada com tecnologia de ponta para transformar seu
@@ -141,7 +141,7 @@ const HeroSection = () => {
             <Button
               variant="outline"
               size="lg"
-              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary backdrop-blur-sm"
               asChild
             >
               <a href="#diferenciais">Conheça a Clínica</a>
