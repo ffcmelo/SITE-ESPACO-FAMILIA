@@ -2,13 +2,14 @@ import { Instagram, Linkedin } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
 import SmilePattern from "@/components/ui/SmilePattern";
 import ceoPhoto from "@/assets/ceo-photo.jpg";
+import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
 const team = [{
   name: "Dr. Ricardo Santos",
   specialty: "Implantodontia e Cirurgia",
   cro: "CRO-RJ 12345",
   bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
-  image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80",
-  imagePosition: "center 30%",
+  image: drRicardoPhoto,
+  imagePosition: "center 60%",
   instagram: "#",
   linkedin: "#"
 }, {
