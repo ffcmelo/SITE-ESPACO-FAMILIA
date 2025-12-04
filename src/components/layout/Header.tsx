@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logoHorizontal from "@/assets/logo-horizontal.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -37,23 +38,12 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex flex-col">
-            <span
-              className={cn(
-                "font-logo text-2xl transition-colors duration-300",
-                isScrolled ? "text-primary" : "text-primary-foreground"
-              )}
-            >
-              OdontoVida
-            </span>
-            <span
-              className={cn(
-                "font-slogan text-sm -mt-1 transition-colors duration-300",
-                isScrolled ? "text-secondary" : "text-secondary"
-              )}
-            >
-              Sorrisos que transformam
-            </span>
+          <Link to="/" className="flex items-center">
+            <img 
+              src={logoHorizontal} 
+              alt="Clínica Espaço Família" 
+              className="h-12 md:h-14 w-auto"
+            />
           </Link>
 
           {/* Desktop Navigation */}
