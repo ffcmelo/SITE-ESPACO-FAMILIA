@@ -46,9 +46,9 @@ const ImplantsHero = () => {
         </svg>
       </div>
       
-      {/* Smile Pattern */}
-      <div className="absolute bottom-12 left-0 right-0 z-10 hidden md:block">
-        <SmilePattern variant="sequence" color="secondary" count={7} size="md" opacity={0.8} className="justify-center rounded-md shadow-md bg-secondary" />
+      {/* Smile Pattern - HIGH visibility */}
+      <div className="absolute bottom-14 left-0 right-0 z-10 hidden md:block">
+        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.9} className="justify-center" />
       </div>
     </section>;
 };
