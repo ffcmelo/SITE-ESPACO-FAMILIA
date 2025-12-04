@@ -5,7 +5,7 @@ import SmilePattern from "@/components/ui/SmilePattern";
 const benefits = [{
   icon: Clock,
   title: "Economia de Tempo",
-  description: "Preencha seus dados antes de chegar à clínica"
+  description: "Plano de tratamento mais adequado para você"
 }, {
   icon: FileText,
   title: "Histórico Completo",
