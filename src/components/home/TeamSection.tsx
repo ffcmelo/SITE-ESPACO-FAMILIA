@@ -7,7 +7,7 @@ const team = [{
   name: "Dra. Dayana Moraes",
   specialty: "Endodontista e avaliadora",
   cro: "CRO-RJ 12345",
-  bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
+  bio: "Especialista com mais de 10 anos de experiência em avaliações complexas e endodontia",
   image: drRicardoPhoto,
   imagePosition: "center 30%",
   instagram: "#",
