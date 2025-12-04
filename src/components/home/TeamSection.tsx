@@ -8,6 +8,7 @@ const team = [{
   cro: "CRO-RJ 12345",
   bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
   image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80",
+  imagePosition: "center 30%",
   instagram: "#",
   linkedin: "#"
 }, {
@@ -16,6 +17,7 @@ const team = [{
   cro: "CRO-RJ 23456",
   bio: "Referência em ortodontia estética, especializada em alinhadores invisíveis.",
   image: ceoPhoto,
+  imagePosition: "center 15%",
   instagram: "#",
   linkedin: "#"
 }, {
@@ -24,6 +26,7 @@ const team = [{
   cro: "CRO-RJ 34567",
   bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
   image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
+  imagePosition: "center 30%",
   instagram: "#",
   linkedin: "#"
 }, {
@@ -32,6 +35,7 @@ const team = [{
   cro: "CRO-RJ 45678",
   bio: "Dedicada ao cuidado bucal infantil com técnicas lúdicas e acolhedoras.",
   image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80",
+  imagePosition: "center 30%",
   instagram: "#",
   linkedin: "#"
 }];
@@ -61,7 +65,8 @@ const TeamSection = () => {
                 <img 
                   src={member.image} 
                   alt={member.name}
-                  className="w-full h-full object-cover object-[center_30%] transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  style={{ objectPosition: member.imagePosition }}
                 />
               </div>
 
