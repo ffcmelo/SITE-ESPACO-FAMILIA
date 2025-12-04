@@ -78,10 +78,7 @@ const ImplantCTA = () => {
             </div>
 
             <div className="pt-4 border-t border-primary-foreground/20">
-              <p className="font-body text-primary-foreground/60 text-sm">
-                ✓ Avaliação gratuita • ✓ Parcelamento em até 12x • ✓ Atendimento
-                humanizado
-              </p>
+              <p className="font-body text-primary-foreground/60 text-sm">✓ Avaliação gratuita • ✓ Parcelamento em até 24x • ✓ Atendimento humanizado</p>
             </div>
           </div>
 
