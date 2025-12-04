@@ -97,7 +97,7 @@ const HeroSection = () => {
       
       {/* Smile Pattern */}
       <div className="absolute bottom-8 left-0 right-0 z-10 hidden md:block">
-        <SmilePattern variant="sequence" color="secondary" count={7} size="sm" opacity={0.6} className="justify-center" />
+        <SmilePattern variant="sequence" color="secondary" count={7} size="md" opacity={0.8} className="justify-center" />
       </div>
     </section>
   );

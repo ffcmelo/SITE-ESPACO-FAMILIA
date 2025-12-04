@@ -51,7 +51,7 @@ const ImplantCTA = () => {
       
       {/* Smile Pattern decoration */}
       <div className="absolute top-12 left-1/2 -translate-x-1/2 hidden lg:block">
-        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.3} />
+        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.7} />
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
