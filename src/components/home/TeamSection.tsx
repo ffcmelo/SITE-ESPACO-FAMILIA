@@ -5,7 +5,7 @@ import ceoPhoto from "@/assets/ceo-photo.jpg";
 import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
 const team = [{
   name: "Dra. Dayana Moraes",
-  specialty: "Implantodontia e Cirurgia",
+  specialty: "Endodontista e avaliadora",
   cro: "CRO-RJ 12345",
   bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
   image: drRicardoPhoto,
