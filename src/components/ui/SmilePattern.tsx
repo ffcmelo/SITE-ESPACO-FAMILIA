@@ -94,14 +94,14 @@ const SmilePattern = ({
   }
   if (variant === "sequence") {
     return <div className={cn("flex items-center justify-center gap-3 md:gap-5", className)}>
-        {[...Array(count)].map((_, i) => {})}
+        {[...Array(count)].map((_, i) => <SmileArc key={i} />)}
       </div>;
   }
   if (variant === "divider") {
     return <div className={cn("flex items-center justify-center gap-6", className)}>
         <div className="flex-1 h-px bg-border/40" />
         <div className="flex items-center gap-3">
-          {[...Array(Math.min(count, 3))].map((_, i) => {})}
+          {[...Array(Math.min(count, 3))].map((_, i) => <SmileArc key={i} />)}
         </div>
         <div className="flex-1 h-px bg-border/40" />
       </div>;

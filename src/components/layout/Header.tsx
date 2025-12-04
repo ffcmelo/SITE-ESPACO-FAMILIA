@@ -1,13 +1,16 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import logoHorizontal from "@/assets/logo-horizontal.png";
+
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -15,6 +18,38 @@ const Header = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const scrollToElement = (targetId: string) => {
+    const element = document.getElementById(targetId);
+    if (element) {
+      const headerOffset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
+  };
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (href.includes('#')) {
+      const [path, hash] = href.split('#');
+      const targetId = hash;
+      const isHomePage = location.pathname === '/' || location.pathname === '';
+      const targetIsHome = path === '/' || path === '';
+
+      if (isHomePage && targetIsHome) {
+        e.preventDefault();
+        scrollToElement(targetId);
+      } else if (!isHomePage && targetIsHome) {
+        e.preventDefault();
+        navigate('/');
+        setTimeout(() => scrollToElement(targetId), 100);
+      }
+    }
+    setIsMenuOpen(false);
+  };
   const navLinks = [{
     href: "/",
     label: "Início"
@@ -42,9 +77,9 @@ const Header = () => {
             <img src={logoHorizontal} alt="Clínica Espaço Família" className="h-12 md:h-14 w-auto" />
           </Link>
 
-          {/* Desktop Navigation */}
+{/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-8">
-            {navLinks.map(link => <Link key={link.href} to={link.href} className={cn("font-body text-sm font-medium transition-colors duration-300 hover:text-accent relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-accent after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100", isScrolled ? "text-foreground" : "text-primary-foreground")}>
+            {navLinks.map(link => <Link key={link.href} to={link.href} onClick={(e) => handleNavClick(e, link.href)} className={cn("font-body text-sm font-medium transition-colors duration-300 hover:text-accent relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-accent after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100", isScrolled ? "text-foreground" : "text-primary-foreground")}>
                 {link.label}
               </Link>)}
           </nav>
@@ -68,8 +103,8 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMenuOpen && <div className="lg:hidden bg-background rounded-lg shadow-xl mb-4 p-6 animate-fade-in">
-            <nav className="flex flex-col gap-4">
-              {navLinks.map(link => <Link key={link.href} to={link.href} className="font-body text-foreground hover:text-accent transition-colors py-2" onClick={() => setIsMenuOpen(false)}>
+<nav className="flex flex-col gap-4">
+              {navLinks.map(link => <Link key={link.href} to={link.href} className="font-body text-foreground hover:text-accent transition-colors py-2" onClick={(e) => handleNavClick(e, link.href)}>
                   {link.label}
                 </Link>)}
               <Button variant="default" className="mt-4" asChild>
