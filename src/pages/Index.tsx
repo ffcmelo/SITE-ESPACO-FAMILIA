@@ -3,6 +3,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import HeroSection from "@/components/home/HeroSection";
 import DifferentialsSection from "@/components/home/DifferentialsSection";
+import PlansSection from "@/components/home/PlansSection";
 import CheckInSection from "@/components/home/CheckInSection";
 import TreatmentPlanSection from "@/components/home/TreatmentPlanSection";
 import TeamSection from "@/components/home/TeamSection";
@@ -17,6 +18,7 @@ const Index = () => {
       <main>
         <HeroSection />
         <DifferentialsSection />
+        <PlansSection />
         <CheckInSection />
         <TreatmentPlanSection />
         <TeamSection />

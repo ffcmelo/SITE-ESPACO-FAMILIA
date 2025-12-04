@@ -54,6 +54,7 @@ const Header = () => {
   const navLinks = [
     { href: "/", label: "Início" },
     { href: "/#diferenciais", label: "Diferenciais" },
+    { href: "/#planos", label: "Nossos Planos" },
     { href: "/#equipe", label: "Equipe" },
     { href: "/implantes", label: "Implantes" },
     { href: "/#formas-pagamento", label: "Forma de Pagamento" },
