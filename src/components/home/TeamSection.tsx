@@ -57,7 +57,13 @@ const TeamSection = () => {
               <div className="h-1 bg-secondary" />
 
               {/* Image */}
-              
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src={member.image} 
+                  alt={member.name}
+                  className="w-full h-full object-cover object-[center_30%] transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
 
               {/* Content */}
               <div className="p-6">
