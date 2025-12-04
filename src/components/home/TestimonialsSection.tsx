@@ -50,7 +50,7 @@ const TestimonialsSection = () => {
   return (
     <section id="depoimentos" className="relative py-20 lg:py-32 bg-muted/30 overflow-hidden">
       {/* Scattered Smile Pattern */}
-      <SmilePattern variant="scattered" color="secondary" count={4} size="md" opacity={0.15} />
+      <SmilePattern variant="scattered" color="secondary" count={4} size="sm" opacity={0.12} />
       
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}

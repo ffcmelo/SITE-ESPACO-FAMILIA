@@ -61,7 +61,7 @@ const DifferentialsSection = () => {
             Combinamos excelência técnica com um atendimento acolhedor para
             proporcionar a melhor experiência em cuidados odontológicos.
           </p>
-          <SmilePattern variant="divider" color="secondary" count={3} size="sm" className="max-w-md mx-auto" />
+          <SmilePattern variant="divider" color="secondary" count={3} size="sm" opacity={0.25} className="max-w-md mx-auto" />
         </div>
 
         {/* Grid */}

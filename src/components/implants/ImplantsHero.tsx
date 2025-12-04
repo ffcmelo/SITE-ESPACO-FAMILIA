@@ -69,7 +69,7 @@ const ImplantsHero = () => {
       
       {/* Smile Pattern */}
       <div className="absolute bottom-12 left-0 right-0 z-10 hidden md:block">
-        <SmilePattern variant="sequence" color="secondary" count={7} size="sm" opacity={0.7} className="justify-center" />
+        <SmilePattern variant="sequence" color="secondary" count={7} size="md" opacity={0.8} className="justify-center" />
       </div>
     </section>
   );

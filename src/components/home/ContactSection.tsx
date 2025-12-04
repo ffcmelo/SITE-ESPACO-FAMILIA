@@ -45,7 +45,7 @@ const ContactSection = () => {
     <section id="contato" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Smile Divider */}
-        <SmilePattern variant="divider" color="accent" count={3} size="md" className="max-w-lg mx-auto mb-16" />
+        <SmilePattern variant="divider" color="accent" count={3} size="sm" opacity={0.25} className="max-w-lg mx-auto mb-16" />
         
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
           {/* Contact Info */}
