@@ -7,7 +7,7 @@ const differentials = [
     title: "Tecnologia de Ponta",
     description:
       "Tomografia 3D, cirurgia guiada e planejamento digital para máxima precisão.",
-    features: ["Scanner intraoral", "Cirurgia guiada por computador", "Próteses CAD/CAM"],
+    features: ["Tomografia computadorizada", "Cirurgia guiada por computador", "Próteses CAD/CAM"],
   },
   {
     icon: Award,
