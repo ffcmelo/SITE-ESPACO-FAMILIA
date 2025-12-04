@@ -1,6 +1,8 @@
 import { Instagram, Linkedin } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
 import SmilePattern from "@/components/ui/SmilePattern";
+import teamMemberImage from "@/assets/team-member.jpg";
+
 const team = [
   {
     name: "Dr. Ricardo Santos",
@@ -16,7 +18,7 @@ const team = [
     specialty: "Ortodontia",
     cro: "CRO-RJ 23456",
     bio: "Referência em ortodontia estética, especializada em alinhadores invisíveis.",
-    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80",
+    image: teamMemberImage,
     instagram: "#",
     linkedin: "#",
   },
