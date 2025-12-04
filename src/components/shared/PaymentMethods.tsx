@@ -21,7 +21,7 @@ const PaymentMethods = () => {
   ];
 
   return (
-    <section className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
+    <section id="formas-pagamento" className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
       {/* Decorative elements */}
       <div className="absolute top-8 left-8 opacity-20">
         <SmilePattern variant="single" color="primary" size="lg" />

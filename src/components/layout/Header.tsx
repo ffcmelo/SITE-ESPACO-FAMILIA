@@ -28,6 +28,9 @@ const Header = () => {
     href: "/implantes",
     label: "Implantes"
   }, {
+    href: "/#formas-pagamento",
+    label: "Forma de Pagamento"
+  }, {
     href: "/#contato",
     label: "Contato"
   }];
