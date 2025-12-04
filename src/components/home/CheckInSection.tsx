@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Clock, FileText, Target, Smartphone } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
-import SmilePattern from "@/components/ui/SmilePattern";
 const benefits = [{
   icon: Clock,
   title: "Economia de Tempo",
@@ -21,9 +20,6 @@ const benefits = [{
 }];
 const CheckInSection = () => {
   return <section className="relative py-20 lg:py-32 bg-muted/30 overflow-hidden">
-      {/* Scattered Smile Pattern - SUBTLE background */}
-      <SmilePattern variant="scattered" color="muted" count={4} size="sm" opacity={0.08} />
-      
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content */}

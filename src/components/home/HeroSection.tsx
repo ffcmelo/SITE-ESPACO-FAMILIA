@@ -3,7 +3,6 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useState, useEffect, useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
-import SmilePattern from "@/components/ui/SmilePattern";
 
 const heroImages = [
   {
@@ -99,23 +98,8 @@ const HeroSection = () => {
         </div>
       </div>
 
-      {/* Smile Pattern Top Decoration - HIGH visibility */}
-      <div className="absolute top-4 md:top-8 left-0 right-0 z-10 flex justify-center">
-        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.85} />
-      </div>
-
       {/* Overlay */}
       <div className="absolute inset-0 bg-primary/50" />
-
-      {/* Scattered Smile Pattern Background - SUBTLE */}
-      <SmilePattern 
-        variant="scattered" 
-        color="secondary" 
-        count={4} 
-        size="md" 
-        opacity={0.12} 
-        className="z-[1]"
-      />
 
       {/* Navigation Arrows */}
       <button

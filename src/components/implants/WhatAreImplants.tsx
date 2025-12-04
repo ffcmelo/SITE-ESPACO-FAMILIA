@@ -1,5 +1,4 @@
 import { CheckCircle2 } from "lucide-react";
-import SmilePattern from "@/components/ui/SmilePattern";
 
 const benefits = [
   "Aparência natural e estética perfeita",
@@ -46,7 +45,6 @@ const WhatAreImplants = () => {
               <h2 className="font-heading text-3xl md:text-4xl text-primary mt-2 mb-4">
                 O Que São <span className="text-accent">Implantes Dentários</span>?
               </h2>
-              <SmilePattern variant="divider" color="secondary" count={3} size="sm" opacity={0.45} className="max-w-xs" />
             </div>
 
             <p className="font-body text-foreground/70 leading-relaxed text-lg">

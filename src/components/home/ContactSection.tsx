@@ -4,7 +4,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send, Phone, Mail, MapPin } from "lucide-react";
-import SmilePattern from "@/components/ui/SmilePattern";
 const ContactSection = () => {
   const {
     toast
@@ -42,9 +41,6 @@ const ContactSection = () => {
   };
   return <section id="contato" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
-        {/* Smile Divider - MEDIUM visibility */}
-        <SmilePattern variant="divider" color="secondary" count={3} size="sm" opacity={0.45} className="max-w-lg mx-auto mb-16" />
-        
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20">
           {/* Contact Info */}
           <div className="space-y-8">

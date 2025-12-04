@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import SmilePattern from "@/components/ui/SmilePattern";
 const ImplantsHero = () => {
   return <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
       {/* Background Image */}
@@ -44,11 +43,6 @@ const ImplantsHero = () => {
         <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full">
           <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="hsl(54 100% 97%)" />
         </svg>
-      </div>
-      
-      {/* Smile Pattern - HIGH visibility */}
-      <div className="absolute bottom-14 left-0 right-0 z-10 hidden md:block">
-        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.9} className="justify-center" />
       </div>
     </section>;
 };

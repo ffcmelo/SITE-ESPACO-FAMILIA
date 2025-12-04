@@ -4,7 +4,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Send, Phone, MessageCircle } from "lucide-react";
-import SmilePattern from "@/components/ui/SmilePattern";
 const ImplantCTA = () => {
   const {
     toast
@@ -42,11 +41,6 @@ const ImplantCTA = () => {
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-secondary/10 rounded-full blur-3xl" />
-      
-      {/* Smile Pattern decoration */}
-      <div className="absolute top-12 left-1/2 -translate-x-1/2 hidden lg:block">
-        <SmilePattern variant="sequence" color="secondary" count={5} size="md" opacity={0.7} />
-      </div>
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
