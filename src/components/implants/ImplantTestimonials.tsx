@@ -2,25 +2,28 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Roberto Almeida",
-    text: "Perdi meus dentes há anos e vivia constrangido. Fiz o protocolo all-on-4 e minha vida mudou completamente. Voltar a sorrir e comer de tudo é impagável!",
+    name: "Maria Lourdes",
+    text: "Sempre tive medo de dentista, já por ter tido péssimas experiências, mas, na Clínica Odontológica Espaço Família, me senti acolhida, tratada com respeito e carinho, desde as secretárias até os profissionais da área que me atenderam com toda a calma, muito obrigada a Dra Fabiane, que colocou até música pra que eu pudesse relaxar.",
     rating: 5,
-    procedure: "Protocolo All-on-4",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
+    date: "Há 10 semanas",
+    initial: "M",
+    avatarColor: "bg-cyan-500",
   },
   {
-    name: "Sandra Martins",
-    text: "Tinha muito medo de cirurgia, mas o Dr. Ricardo me deixou super tranquila. O procedimento foi rápido e a recuperação muito melhor do que imaginei.",
+    name: "Luiz Andre Monteiro",
+    text: "Eu gostaria muito de agradecer por tudo e parabenizar o Dr. Rodrigo excelente profissional, passou muita segurança e tbm a assistente foi muito top, na verdade todos na clínica das recepcionistas aos Doutores que me acompanharam, Muito obrigado a todos.",
     rating: 5,
-    procedure: "Implante Unitário",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+    date: "Há 28 semanas",
+    initial: "L",
+    avatarColor: "bg-amber-500",
   },
   {
-    name: "Paulo César",
-    text: "Pesquisei várias clínicas antes de decidir pela OdontoVida. A estrutura, tecnologia e atendimento são realmente diferenciados. Super recomendo!",
+    name: "Jakeline Nascimento",
+    text: "Quero deixar meu agradecimento a toda equipe da Clínica Odontológica Espaço Família. Principalmente a Dra. Fabiane, um ser humano ímpar. Difícil vc encontrar Profissionais qualificados e humanos...Super indico. Que Deus os abençoe grandemente.",
     rating: 5,
-    procedure: "Implantes Múltiplos",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+    date: "Há 37 semanas",
+    initial: "J",
+    avatarColor: "bg-emerald-500",
   },
 ];
 
@@ -34,7 +37,7 @@ const ImplantTestimonials = () => {
             Histórias de <span className="text-accent">Transformação</span>
           </h2>
           <p className="font-body text-foreground/70">
-            Conheça pacientes que recuperaram seus sorrisos com implantes.
+            Conheça pacientes que recuperaram seus sorrisos com a nossa equipe.
           </p>
         </div>
 
@@ -65,17 +68,17 @@ const ImplantTestimonials = () => {
 
               {/* Author */}
               <div className="flex items-center gap-4">
-                <img
-                  src={testimonial.image}
-                  alt={testimonial.name}
-                  className="w-12 h-12 rounded-full object-cover border-2 border-secondary"
-                />
+                <div
+                  className={`w-12 h-12 rounded-full ${testimonial.avatarColor} flex items-center justify-center text-white font-heading text-lg`}
+                >
+                  {testimonial.initial}
+                </div>
                 <div>
                   <p className="font-heading text-primary text-sm">
                     {testimonial.name}
                   </p>
                   <p className="font-body text-accent text-xs">
-                    {testimonial.procedure}
+                    {testimonial.date}
                   </p>
                 </div>
               </div>
