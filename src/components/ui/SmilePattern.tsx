@@ -1,4 +1,24 @@
 import { cn } from "@/lib/utils";
+
+/**
+ * ===================================================================
+ * ELEMENTO EXCLUSIVO DA MARCA - CLÍNICA ESPAÇO FAMÍLIA
+ * ===================================================================
+ * 
+ * Este componente renderiza o sorriso oficial da marca.
+ * NÃO É PERMITIDO MODIFICAR A FORMA DO SORRISO.
+ * NÃO É PERMITIDO USAR OUTRO MODELO DE SORRISO.
+ * 
+ * Referência visual: user-uploads://Imagem_PNG_17.png
+ * 
+ * O sorriso possui:
+ * - Serifa vertical à esquerda (linha descendo)
+ * - Curva U suave e simétrica
+ * - Terminação natural à direita
+ * 
+ * ===================================================================
+ */
+
 interface SmilePatternProps {
   variant?: "single" | "sequence" | "scattered" | "divider";
   color?: "primary" | "secondary" | "accent" | "muted";
@@ -7,111 +27,128 @@ interface SmilePatternProps {
   className?: string;
   opacity?: number;
 }
+
 const SmilePattern = ({
   variant = "single",
   color = "secondary",
   count = 5,
   size = "md",
   className,
-  opacity = 1
+  opacity = 1,
 }: SmilePatternProps) => {
   const colorMap = {
-    primary: "stroke-primary",
-    secondary: "stroke-secondary",
-    accent: "stroke-accent",
-    muted: "stroke-muted-foreground"
+    primary: "text-primary",
+    secondary: "text-secondary",
+    accent: "text-accent",
+    muted: "text-muted-foreground",
   };
-  const sizeMap = {
-    sm: {
-      width: 28,
-      height: 10,
-      strokeWidth: 2
-    },
-    md: {
-      width: 48,
-      height: 16,
-      strokeWidth: 3
-    },
-    lg: {
-      width: 72,
-      height: 24,
-      strokeWidth: 4
-    }
-  };
-  const {
-    width,
-    height,
-    strokeWidth
-  } = sizeMap[size];
 
-  // Single smile arc SVG - matches EXACTLY the Espaço Família logo smile
-  // This is the ONLY permitted smile pattern - do not modify this shape
-  const SmileArc = ({
-    className: arcClassName
-  }: {
-    className?: string;
-  }) => <svg width={width} height={height * 1.5} viewBox="0 0 100 60" fill="none" className={cn(arcClassName)} style={{
-    opacity
-  }}>
-      {/* Exact smile from brand identity - U-shape with left serif */}
-      <path d="M 10 5 L 10 15 Q 10 45 50 50 Q 90 45 90 15" stroke="currentColor" strokeWidth={strokeWidth * 2} strokeLinecap="round" strokeLinejoin="round" fill="none" className={colorMap[color].replace('stroke-', 'text-')} />
-    </svg>;
+  const sizeMap = {
+    sm: { width: 32, height: 18, strokeWidth: 2.5 },
+    md: { width: 56, height: 32, strokeWidth: 3.5 },
+    lg: { width: 80, height: 46, strokeWidth: 4.5 },
+  };
+
+  const { width, height, strokeWidth } = sizeMap[size];
+
+  /**
+   * SVG do sorriso oficial - FORMA EXATA da marca
+   * Path baseado na imagem de referência:
+   * - Começa com serifa vertical à esquerda
+   * - Desce em curva U suave
+   * - Sobe e termina à direita
+   */
+  const SmileArc = ({ className: arcClassName }: { className?: string }) => (
+    <svg
+      width={width}
+      height={height}
+      viewBox="0 0 100 58"
+      fill="none"
+      className={cn(colorMap[color], arcClassName)}
+      style={{ opacity }}
+    >
+      {/* 
+        FORMA OFICIAL DO SORRISO - NÃO MODIFICAR
+        M 8 2: Início no topo esquerdo
+        L 8 14: Serifa vertical descendo
+        Q 8 48 50 52: Curva para baixo até o centro
+        Q 92 48 92 14: Curva subindo até a direita
+      */}
+      <path
+        d="M 8 2 L 8 14 Q 8 48 50 52 Q 92 48 92 14"
+        stroke="currentColor"
+        strokeWidth={strokeWidth}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+      />
+    </svg>
+  );
+
   if (variant === "single") {
-    return <div className={cn("inline-flex", className)}>
+    return (
+      <div className={cn("inline-flex items-center justify-center", className)}>
         <SmileArc />
-      </div>;
+      </div>
+    );
   }
+
   if (variant === "sequence") {
-    return <div className={cn("flex items-center justify-center gap-2 md:gap-4", className)}>
-        {[...Array(count)].map((_, i) => {})}
-      </div>;
+    return (
+      <div className={cn("flex items-center justify-center gap-3 md:gap-5", className)}>
+        {[...Array(count)].map((_, i) => (
+          <SmileArc key={i} />
+        ))}
+      </div>
+    );
   }
+
   if (variant === "divider") {
-    return <div className={cn("flex items-center justify-center gap-4", className)}>
-        <div className="flex-1 h-px bg-border/50" />
-        <div className="flex items-center gap-2">
-          {[...Array(Math.min(count, 3))].map((_, i) => <SmileArc key={i} />)}
+    return (
+      <div className={cn("flex items-center justify-center gap-6", className)}>
+        <div className="flex-1 h-px bg-border/40" />
+        <div className="flex items-center gap-3">
+          {[...Array(Math.min(count, 3))].map((_, i) => (
+            <SmileArc key={i} />
+          ))}
         </div>
-        <div className="flex-1 h-px bg-border/50" />
-      </div>;
+        <div className="flex-1 h-px bg-border/40" />
+      </div>
+    );
   }
+
   if (variant === "scattered") {
-    const positions = [{
-      top: "10%",
-      left: "5%",
-      rotate: "-15deg"
-    }, {
-      top: "20%",
-      right: "8%",
-      rotate: "10deg"
-    }, {
-      top: "40%",
-      left: "3%",
-      rotate: "5deg"
-    }, {
-      top: "60%",
-      right: "5%",
-      rotate: "-10deg"
-    }, {
-      top: "75%",
-      left: "8%",
-      rotate: "15deg"
-    }, {
-      top: "85%",
-      right: "10%",
-      rotate: "-5deg"
-    }];
-    return <div className={cn("absolute inset-0 overflow-hidden pointer-events-none", className)}>
-        {positions.slice(0, count).map((pos, i) => <div key={i} className="absolute" style={{
-        top: pos.top,
-        left: pos.left,
-        right: pos.right,
-        transform: `rotate(${pos.rotate})`
-      }}>
+    // Posições harmônicas - distribuição equilibrada
+    const positions = [
+      { top: "8%", left: "4%", rotate: "-12deg" },
+      { top: "15%", right: "6%", rotate: "8deg" },
+      { top: "45%", left: "2%", rotate: "5deg" },
+      { top: "55%", right: "4%", rotate: "-8deg" },
+      { top: "78%", left: "6%", rotate: "12deg" },
+      { top: "88%", right: "8%", rotate: "-5deg" },
+    ];
+
+    return (
+      <div className={cn("absolute inset-0 overflow-hidden pointer-events-none", className)}>
+        {positions.slice(0, count).map((pos, i) => (
+          <div
+            key={i}
+            className="absolute transition-opacity duration-500"
+            style={{
+              top: pos.top,
+              left: pos.left,
+              right: pos.right,
+              transform: `rotate(${pos.rotate})`,
+            }}
+          >
             <SmileArc />
-          </div>)}
-      </div>;
+          </div>
+        ))}
+      </div>
+    );
   }
+
   return null;
 };
+
 export default SmilePattern;
