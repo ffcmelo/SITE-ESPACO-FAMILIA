@@ -25,25 +25,25 @@ const SmilePattern = ({
   };
 
   const sizeMap = {
-    sm: { width: 24, height: 12, strokeWidth: 2 },
-    md: { width: 40, height: 20, strokeWidth: 3 },
-    lg: { width: 60, height: 30, strokeWidth: 4 },
+    sm: { width: 28, height: 10, strokeWidth: 2 },
+    md: { width: 48, height: 16, strokeWidth: 3 },
+    lg: { width: 72, height: 24, strokeWidth: 4 },
   };
 
   const { width, height, strokeWidth } = sizeMap[size];
 
-  // Single smile arc SVG
+  // Single smile arc SVG - matches the Espaço Família logo smile
   const SmileArc = ({ className: arcClassName }: { className?: string }) => (
     <svg
       width={width}
       height={height}
-      viewBox="0 0 40 20"
+      viewBox="0 0 40 14"
       fill="none"
       className={cn(colorMap[color], arcClassName)}
       style={{ opacity }}
     >
       <path
-        d="M2 2C2 2 10 18 20 18C30 18 38 2 38 2"
+        d="M3 4 Q20 16 37 4"
         strokeWidth={strokeWidth}
         strokeLinecap="round"
         fill="none"
