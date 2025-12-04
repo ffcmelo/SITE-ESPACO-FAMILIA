@@ -8,6 +8,7 @@ import {
   Instagram,
   Linkedin,
 } from "lucide-react";
+import logoVertical from "@/assets/logo-vertical.png";
 
 const Footer = () => {
   return (
@@ -17,14 +18,14 @@ const Footer = () => {
           {/* Logo & Description */}
           <div className="space-y-4">
             <div>
-              <h3 className="font-logo text-2xl">OdontoVida</h3>
-              <p className="font-slogan text-secondary">
-                Sorrisos que transformam
-              </p>
+              <img 
+                src={logoVertical} 
+                alt="Clínica Espaço Família" 
+                className="h-20 w-auto"
+              />
             </div>
             <p className="font-body text-primary-foreground/80 text-sm leading-relaxed">
-              Há mais de 15 anos cuidando do seu sorriso com tecnologia de ponta
-              e atendimento humanizado.
+              Cuidando do sorriso da sua família com carinho, dedicação e tecnologia de ponta.
             </p>
             <div className="flex gap-4 pt-4">
               <a
@@ -120,10 +121,10 @@ const Footer = () => {
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-secondary flex-shrink-0" />
                 <a
-                  href="mailto:contato@odontovida.com.br"
+                  href="mailto:contato@espacofamilia.com.br"
                   className="font-body text-sm text-primary-foreground/80 hover:text-secondary transition-colors"
                 >
-                  contato@odontovida.com.br
+                  contato@espacofamilia.com.br
                 </a>
               </div>
             </div>
@@ -168,7 +169,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="mt-12 pt-8 border-t border-primary-foreground/20 text-center">
           <p className="font-body text-sm text-primary-foreground/60">
-            © {new Date().getFullYear()} OdontoVida. Todos os direitos
+            © {new Date().getFullYear()} Clínica Espaço Família. Todos os direitos
             reservados.
           </p>
         </div>
