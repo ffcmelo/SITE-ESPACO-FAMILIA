@@ -102,20 +102,20 @@ const Footer = () => {
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
                 <p className="font-body text-sm text-primary-foreground/80">
-                  Av. das Américas, 1000
+                  Rua Agostinho Coelho, 99a - Sala 604
                   <br />
-                  Barra da Tijuca - Rio de Janeiro/RJ
+                  Campo Grande - Rio de Janeiro/RJ
                   <br />
-                  CEP: 22640-100
+                  CEP: 23050-290
                 </p>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-secondary flex-shrink-0" />
                 <a
-                  href="tel:+552199999999"
+                  href="tel:+552198730222"
                   className="font-body text-sm text-primary-foreground/80 hover:text-secondary transition-colors"
                 >
-                  (21) 99999-9999
+                  (21) 98730-2222 | (21) 2415-3681
                 </a>
               </div>
               <div className="flex items-center gap-3">
@@ -155,14 +155,14 @@ const Footer = () => {
         {/* Map */}
         <div className="mt-12 rounded-xl overflow-hidden h-64">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.0426772477396!2d-43.36485492376486!3d-22.999442979200956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bd6d4e94d0a9d%3A0x8c6c44d2e29c4c4c!2sAv.%20das%20Am%C3%A9ricas%2C%201000%20-%20Barra%20da%20Tijuca%2C%20Rio%20de%20Janeiro%20-%20RJ!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.8!2d-43.5614!3d-22.9023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be1f0e8f8f8f8f%3A0x8f8f8f8f8f8f8f8f!2sRua%20Agostinho%20Coelho%2C%2099%20-%20Campo%20Grande%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2023050-290!5e0!3m2!1spt-BR!2sbr!4v1701700000000!5m2!1spt-BR!2sbr"
             width="100%"
             height="100%"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Localização da Clínica"
+            title="Localização da Clínica Espaço Família"
           ></iframe>
         </div>
 
