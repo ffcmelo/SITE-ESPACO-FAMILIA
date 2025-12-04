@@ -9,7 +9,7 @@ const team = [{
   cro: "CRO-RJ 12345",
   bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
   image: drRicardoPhoto,
-  imagePosition: "center 45%",
+  imagePosition: "center 30%",
   instagram: "#",
   linkedin: "#"
 }, {
