@@ -4,6 +4,12 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Poppins:wght@700&family=Roboto:wght@400;700&display=swap');
 
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Lora&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap");
+
 @layer base {
   :root {
     --background: 54 100% 97%;
@@ -46,6 +52,9 @@
     --sidebar-accent-foreground: 0 0% 14%;
     --sidebar-border: 220 20% 85%;
     --sidebar-ring: 223 56% 62%;
+    --font-sans: Roboto, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    --font-serif: Lora, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
   }
 
   .dark {
@@ -68,6 +77,9 @@
     --border: 221 50% 25%;
     --input: 221 50% 25%;
     --ring: 223 56% 62%;
+    --font-sans: Roboto, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    --font-serif: Lora, ui-serif, Georgia, Cambria, Times New Roman, Times, serif;
+    --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
   }
 }
 
