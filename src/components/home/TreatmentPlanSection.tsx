@@ -53,9 +53,6 @@ const TreatmentPlanSection = () => {
 
         {/* Timeline */}
         <div className="relative">
-          {/* Connector line - desktop */}
-          <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-secondary via-accent to-secondary transform -translate-y-1/2" />
-
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {steps.map((step, index) => (
               <div key={index} className="relative group">
@@ -78,9 +75,6 @@ const TreatmentPlanSection = () => {
                     {step.description}
                   </p>
                 </div>
-
-                {/* Connector dot - desktop */}
-                <div className="hidden lg:block absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-secondary border-4 border-primary" />
               </div>
             ))}
           </div>
