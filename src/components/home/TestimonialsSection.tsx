@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import SmilePattern from "@/components/ui/SmilePattern";
 
 const testimonials = [
   {
     name: "Maria Silva",
-    text: "Fiz meu implante na OdontoVida e foi a melhor decisão! A equipe é super atenciosa e o Dr. Ricardo é um profissional excepcional. Recomendo de olhos fechados!",
+    text: "Fiz meu implante na Espaço Família e foi a melhor decisão! A equipe é super atenciosa e os profissionais são excepcionais. Recomendo de olhos fechados!",
     rating: 5,
     date: "Novembro 2024",
     image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
@@ -47,8 +48,11 @@ const TestimonialsSection = () => {
   };
 
   return (
-    <section id="depoimentos" className="py-20 lg:py-32 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section id="depoimentos" className="relative py-20 lg:py-32 bg-muted/30 overflow-hidden">
+      {/* Scattered Smile Pattern */}
+      <SmilePattern variant="scattered" color="secondary" count={4} size="md" opacity={0.15} />
+      
+      <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">

@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Play, Pause } from "lucide-react";
 import { useState, useRef } from "react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
-
+import SmilePattern from "@/components/ui/SmilePattern";
 const HeroSection = () => {
   const [isPlaying, setIsPlaying] = useState(true);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -94,6 +94,11 @@ const HeroSection = () => {
 
       {/* Wave Decoration */}
       <WaveDecoration variant="bottom" color="background" />
+      
+      {/* Smile Pattern */}
+      <div className="absolute bottom-8 left-0 right-0 z-10 hidden md:block">
+        <SmilePattern variant="sequence" color="secondary" count={7} size="sm" opacity={0.6} className="justify-center" />
+      </div>
     </section>
   );
 };
