@@ -50,27 +50,12 @@ const SmilePattern = ({
     className: arcClassName
   }: {
     className?: string;
-  }) => (
-    <svg 
-      width={width} 
-      height={height * 1.5} 
-      viewBox="0 0 100 60" 
-      fill="none" 
-      className={cn(arcClassName)} 
-      style={{ opacity }}
-    >
+  }) => <svg width={width} height={height * 1.5} viewBox="0 0 100 60" fill="none" className={cn(arcClassName)} style={{
+    opacity
+  }}>
       {/* Exact smile from brand identity - U-shape with left serif */}
-      <path 
-        d="M 10 5 L 10 15 Q 10 45 50 50 Q 90 45 90 15" 
-        stroke="currentColor"
-        strokeWidth={strokeWidth * 2}
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        fill="none"
-        className={colorMap[color].replace('stroke-', 'text-')}
-      />
-    </svg>
-  );
+      <path d="M 10 5 L 10 15 Q 10 45 50 50 Q 90 45 90 15" stroke="currentColor" strokeWidth={strokeWidth * 2} strokeLinecap="round" strokeLinejoin="round" fill="none" className={colorMap[color].replace('stroke-', 'text-')} />
+    </svg>;
   if (variant === "single") {
     return <div className={cn("inline-flex", className)}>
         <SmileArc />
@@ -78,7 +63,7 @@ const SmilePattern = ({
   }
   if (variant === "sequence") {
     return <div className={cn("flex items-center justify-center gap-2 md:gap-4", className)}>
-        {[...Array(count)].map((_, i) => <SmileArc key={i} />)}
+        {[...Array(count)].map((_, i) => {})}
       </div>;
   }
   if (variant === "divider") {
