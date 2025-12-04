@@ -1,4 +1,5 @@
 import { Instagram, Linkedin } from "lucide-react";
+import WaveDecoration from "@/components/ui/WaveDecoration";
 
 const team = [
   {
@@ -41,7 +42,7 @@ const team = [
 
 const TeamSection = () => {
   return (
-    <section id="equipe" className="py-20 lg:py-32 bg-background">
+    <section id="equipe" className="relative py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -109,6 +110,9 @@ const TeamSection = () => {
           ))}
         </div>
       </div>
+      
+      {/* Wave Decoration */}
+      <WaveDecoration variant="bottom" color="secondary" className="opacity-30" />
     </section>
   );
 };
