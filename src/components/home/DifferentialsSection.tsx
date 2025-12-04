@@ -26,7 +26,7 @@ const differentials = [
     icon: ClipboardCheck,
     title: "Check-in Digital",
     description:
-      "Sua avaliação começa antes da consulta, otimizando seu tempo e melhorando o atendimento.",
+      "Sua consulta será esclarecedora e seu plano de tratamento detalhado, otimizando seu tempo e melhorando o atendimento.",
   },
   {
     icon: Users,
