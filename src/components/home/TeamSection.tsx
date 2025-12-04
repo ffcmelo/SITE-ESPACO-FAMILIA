@@ -14,7 +14,7 @@ const team = [{
   linkedin: "#"
 }, {
   name: "Dra. Mariana Costa",
-  specialty: "Ortodontia",
+  specialty: "Fundadora e Clinico Geral",
   cro: "CRO-RJ 23456",
   bio: "Referência em ortodontia estética, especializada em alinhadores invisíveis.",
   image: ceoPhoto,
