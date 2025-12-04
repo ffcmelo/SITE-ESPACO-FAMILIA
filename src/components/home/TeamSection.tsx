@@ -12,7 +12,7 @@ const team = [{
   instagram: "#",
   linkedin: "#"
 }, {
-  name: "Dra. Mariana Costa",
+  name: "Dra. Fabiane Melo",
   specialty: "Fundadora e Clinico Geral",
   cro: "CRO-RJ41529",
   bio: "Mais de 12 anos de experiência em liderança e gestão",
