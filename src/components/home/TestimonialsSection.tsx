@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import SmilePattern from "@/components/ui/SmilePattern";
 
 const testimonials = [
   {
@@ -49,9 +48,6 @@ const TestimonialsSection = () => {
 
   return (
     <section id="depoimentos" className="relative py-20 lg:py-32 bg-muted/30 overflow-hidden">
-      {/* Scattered Smile Pattern */}
-      <SmilePattern variant="scattered" color="secondary" count={4} size="sm" opacity={0.12} />
-      
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
