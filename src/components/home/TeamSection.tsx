@@ -4,7 +4,7 @@ import SmilePattern from "@/components/ui/SmilePattern";
 import ceoPhoto from "@/assets/ceo-photo.jpg";
 import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
 const team = [{
-  name: "Dr. Ricardo Santos",
+  name: "Dra. Dayana Moraes",
   specialty: "Implantodontia e Cirurgia",
   cro: "CRO-RJ 12345",
   bio: "Especialista com mais de 15 anos de experiência em implantes e cirurgias complexas.",
