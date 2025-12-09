@@ -56,14 +56,14 @@ const differentials = [
 
 const DifferentialsSection = () => {
   return (
-    <section id="diferenciais" className="relative py-20 lg:py-32 bg-background">
+    <section id="diferenciais" className="relative py-12 md:py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-12">
+          <h2 className="font-heading text-2xl md:text-4xl text-primary mb-3 md:mb-4">
             Por que escolher a <span className="text-accent">Espaço Família</span>?
           </h2>
-          <p className="font-body text-foreground/70">
+          <p className="font-body text-sm md:text-base text-foreground/70">
             Combinamos excelência técnica com um atendimento acolhedor para
             proporcionar a melhor experiência em cuidados odontológicos.
           </p>
@@ -92,16 +92,16 @@ const DifferentialsSection = () => {
 
         {/* Mobile Accordion */}
         <div className="md:hidden">
-          <Accordion type="single" collapsible className="space-y-3">
+          <Accordion type="single" collapsible className="space-y-2">
             {differentials.map((item, index) => (
               <AccordionItem
                 key={index}
                 value={`diff-${index}`}
                 className="bg-card rounded-xl border border-border/50 overflow-hidden"
               >
-                <AccordionTrigger className="px-4 py-4 hover:no-underline [&[data-state=open]>svg]:rotate-180">
+                <AccordionTrigger className="px-4 py-4 min-h-[56px] hover:no-underline [&[data-state=open]>svg]:rotate-180">
                   <div className="flex items-center gap-3 w-full">
-                    <div className="w-10 h-10 rounded-lg bg-secondary/30 flex items-center justify-center flex-shrink-0">
+                    <div className="w-11 h-11 rounded-lg bg-secondary/30 flex items-center justify-center flex-shrink-0">
                       <item.icon className="w-5 h-5 text-secondary" />
                     </div>
                     <h3 className="font-heading text-sm text-primary text-left flex-1">
@@ -110,7 +110,7 @@ const DifferentialsSection = () => {
                   </div>
                 </AccordionTrigger>
                 <AccordionContent className="px-4 pb-4">
-                  <p className="font-body text-foreground/70 text-sm leading-relaxed pl-13">
+                  <p className="font-body text-foreground/70 text-sm leading-relaxed pl-14">
                     {item.description}
                   </p>
                 </AccordionContent>

@@ -71,14 +71,14 @@ const Header = () => {
       )}
     >
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex-shrink-0">
-            <div className="bg-background/90 backdrop-blur-sm rounded-lg px-3 py-2">
+            <div className="bg-background/90 backdrop-blur-sm rounded-lg px-2 py-1.5 md:px-3 md:py-2">
               <img
                 src={logoHorizontal}
                 alt="Espaço Família"
-                className="h-12 md:h-14 w-auto"
+                className="h-10 md:h-14 w-auto"
               />
             </div>
           </Link>
@@ -111,7 +111,7 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2"
+            className="lg:hidden p-3 min-h-[48px] min-w-[48px] flex items-center justify-center"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
           >
@@ -125,19 +125,19 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden bg-background rounded-lg shadow-xl mb-4 p-6 animate-fade-in">
-            <nav className="flex flex-col gap-4">
+          <div className="lg:hidden bg-background rounded-lg shadow-xl mb-4 p-4 animate-fade-in">
+            <nav className="flex flex-col gap-1">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   to={link.href}
-                  className="font-body text-foreground hover:text-accent transition-colors py-2"
+                  className="font-body text-foreground hover:text-accent hover:bg-muted transition-colors py-3 px-3 rounded-lg min-h-[48px] flex items-center"
                   onClick={(e) => handleNavClick(e, link.href)}
                 >
                   {link.label}
                 </Link>
               ))}
-              <Button variant="default" className="mt-4" asChild>
+              <Button variant="default" className="mt-3" asChild>
                 <a href="#contato" onClick={(e) => handleNavClick(e, "/#contato")}>
                   Agendar Consulta
                 </a>
