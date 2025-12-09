@@ -1,6 +1,12 @@
-import { Baby, User, ShieldCheck, Star } from "lucide-react";
+import { Baby, User, Users, Star, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import WaveDecoration from "@/components/ui/WaveDecoration";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const plans = [
   {
@@ -22,11 +28,12 @@ const plans = [
     popular: true,
   },
   {
-    name: "Avance Perio",
-    target: "Tratamento periodontal",
-    description: "Para pacientes com sintomas de periodontite que necessitam de acompanhamento especializado",
-    price: "90,00",
-    icon: ShieldCheck,
+    name: "Essencial F900",
+    target: "Plano Família",
+    description: "Ideal para famílias com mais de 3 pessoas. Economia e cuidado para todos!",
+    price: "58,30",
+    priceNote: "por pessoa",
+    icon: Users,
     color: "bg-secondary",
     popular: false,
   },
@@ -52,8 +59,8 @@ const PlansSection = () => {
           </p>
         </div>
 
-        {/* Plans Grid */}
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        {/* Desktop Plans Grid */}
+        <div className="hidden md:grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
           {plans.map((plan, index) => (
             <div
               key={plan.name}
@@ -97,7 +104,9 @@ const PlansSection = () => {
                     <span className="font-heading text-4xl font-bold text-primary">
                       {plan.price}
                     </span>
-                    <span className="font-body text-sm text-muted-foreground">/mês</span>
+                    <span className="font-body text-sm text-muted-foreground">
+                      /{plan.priceNote || "mês"}
+                    </span>
                   </div>
                 </div>
 
@@ -118,6 +127,70 @@ const PlansSection = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Mobile Plans Accordion */}
+        <div className="md:hidden max-w-lg mx-auto">
+          <Accordion type="single" collapsible className="space-y-3">
+            {plans.map((plan, index) => (
+              <AccordionItem
+                key={plan.name}
+                value={`plan-${index}`}
+                className={`bg-card rounded-2xl border-0 overflow-hidden shadow-lg ${
+                  plan.popular ? "ring-2 ring-accent" : ""
+                }`}
+              >
+                {/* Popular Badge */}
+                {plan.popular && (
+                  <div className="bg-accent text-accent-foreground text-xs font-body font-semibold py-1 text-center flex items-center justify-center gap-1">
+                    <Star className="w-3 h-3 fill-current" />
+                    Mais Popular
+                  </div>
+                )}
+                
+                <AccordionTrigger className="px-5 py-4 hover:no-underline [&[data-state=open]>svg]:rotate-180">
+                  <div className="flex items-center gap-4 w-full">
+                    <div className={`w-12 h-12 ${plan.color} rounded-xl flex items-center justify-center flex-shrink-0`}>
+                      <plan.icon className="w-6 h-6 text-primary-foreground" />
+                    </div>
+                    <div className="flex-1 text-left">
+                      <h3 className="font-heading text-base font-bold text-card-foreground">
+                        {plan.name}
+                      </h3>
+                      <p className="font-body text-sm text-primary">
+                        A partir de R$ {plan.price}
+                        {plan.priceNote && <span className="text-muted-foreground">/{plan.priceNote}</span>}
+                      </p>
+                    </div>
+                  </div>
+                </AccordionTrigger>
+                
+                <AccordionContent className="px-5 pb-5">
+                  <div className="pt-2 border-t border-border/50">
+                    <span className="inline-block bg-muted text-muted-foreground px-3 py-1 rounded-full text-xs font-body mb-3">
+                      {plan.target}
+                    </span>
+                    <p className="font-body text-muted-foreground text-sm mb-4">
+                      {plan.description}
+                    </p>
+                    <Button 
+                      variant={plan.popular ? "default" : "outline"} 
+                      className="w-full"
+                      asChild
+                    >
+                      <a 
+                        href="https://wa.me/5511999999999?text=Olá! Gostaria de saber mais sobre o plano " 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                      >
+                        Quero Contratar
+                      </a>
+                    </Button>
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         </div>
 
         {/* Footer Note */}

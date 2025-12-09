@@ -5,8 +5,15 @@ import {
   Users,
   Award,
   Clock,
+  ChevronDown,
 } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const differentials = [
   {
@@ -62,8 +69,8 @@ const DifferentialsSection = () => {
           </p>
         </div>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {/* Desktop Grid */}
+        <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {differentials.map((item, index) => (
             <div
               key={index}
@@ -81,6 +88,35 @@ const DifferentialsSection = () => {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Mobile Accordion */}
+        <div className="md:hidden">
+          <Accordion type="single" collapsible className="space-y-3">
+            {differentials.map((item, index) => (
+              <AccordionItem
+                key={index}
+                value={`diff-${index}`}
+                className="bg-card rounded-xl border border-border/50 overflow-hidden"
+              >
+                <AccordionTrigger className="px-4 py-4 hover:no-underline [&[data-state=open]>svg]:rotate-180">
+                  <div className="flex items-center gap-3 w-full">
+                    <div className="w-10 h-10 rounded-lg bg-secondary/30 flex items-center justify-center flex-shrink-0">
+                      <item.icon className="w-5 h-5 text-secondary" />
+                    </div>
+                    <h3 className="font-heading text-sm text-primary text-left flex-1">
+                      {item.title}
+                    </h3>
+                  </div>
+                </AccordionTrigger>
+                <AccordionContent className="px-4 pb-4">
+                  <p className="font-body text-foreground/70 text-sm leading-relaxed pl-13">
+                    {item.description}
+                  </p>
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         </div>
       </div>
       

@@ -1,46 +1,45 @@
-import { Instagram, Linkedin } from "lucide-react";
 import WaveDecoration from "@/components/ui/WaveDecoration";
 import ceoPhoto from "@/assets/ceo-photo.jpg";
 import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
-const team = [{
-  name: "Dra. Dayana Moraes",
-  specialty: "Endodontista e avaliadora",
-  cro: "CRO-RJ 42994",
-  bio: "Especialista com mais de 10 anos de experiência em avaliações complexas e endodontia",
-  image: drRicardoPhoto,
-  imagePosition: "center 30%",
-  instagram: "#",
-  linkedin: "#"
-}, {
-  name: "Dra. Fabiane Melo",
-  specialty: "Fundadora e Clinico Geral",
-  cro: "CRO-RJ41529",
-  bio: "Mais de 12 anos de experiência em liderança e gestão",
-  image: ceoPhoto,
-  imagePosition: "center 50%",
-  instagram: "#",
-  linkedin: "#"
-}, {
-  name: "Dr. Felipe Oliveira",
-  specialty: "Endodontia",
-  cro: "CRO-RJ 34567",
-  bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
-  image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
-  imagePosition: "center 30%",
-  instagram: "#",
-  linkedin: "#"
-}, {
-  name: "Dra. Ana Paula Lima",
-  specialty: "Odontopediatria",
-  cro: "CRO-RJ 45678",
-  bio: "Dedicada ao cuidado bucal infantil com técnicas lúdicas e acolhedoras.",
-  image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80",
-  imagePosition: "center 30%",
-  instagram: "#",
-  linkedin: "#"
-}];
+
+const team = [
+  {
+    name: "Dra. Fabiane Melo",
+    specialty: "Fundadora e Clinico Geral",
+    cro: "CRO-RJ41529",
+    bio: "Mais de 12 anos de experiência em liderança e gestão",
+    image: ceoPhoto,
+    imagePosition: "center 50%",
+  },
+  {
+    name: "Dra. Dayana Moraes",
+    specialty: "Endodontista e avaliadora",
+    cro: "CRO-RJ 42994",
+    bio: "Especialista com mais de 10 anos de experiência em avaliações complexas e endodontia",
+    image: drRicardoPhoto,
+    imagePosition: "center 30%",
+  },
+  {
+    name: "Dr. Felipe Oliveira",
+    specialty: "Endodontia",
+    cro: "CRO-RJ 34567",
+    bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
+    image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
+    imagePosition: "center 30%",
+  },
+  {
+    name: "Dra. Ana Paula Lima",
+    specialty: "Odontopediatria",
+    cro: "CRO-RJ 45678",
+    bio: "Dedicada ao cuidado bucal infantil com técnicas lúdicas e acolhedoras.",
+    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80",
+    imagePosition: "center 30%",
+  },
+];
+
 const TeamSection = () => {
-  return <section id="equipe" className="relative py-20 lg:py-32 bg-background">
+  return (
+    <section id="equipe" className="relative py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
@@ -53,43 +52,50 @@ const TeamSection = () => {
           </p>
         </div>
 
-        {/* Team Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {team.map((member, index) => <div key={index} className="bg-card rounded-2xl overflow-hidden card-hover border border-border/50 group">
+        {/* Team Grid - 2 columns on mobile, 4 on desktop */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+          {team.map((member, index) => (
+            <div
+              key={index}
+              className="bg-card rounded-2xl overflow-hidden card-hover border border-border/50 group"
+            >
               {/* Top border accent */}
               <div className="h-1 bg-secondary" />
 
-              {/* Image */}
-              <div className="relative h-64 overflow-hidden">
-                <img 
-                  src={member.image} 
+              {/* Image - shorter on mobile */}
+              <div className="relative h-40 md:h-64 overflow-hidden">
+                <img
+                  src={member.image}
                   alt={member.name}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   style={{ objectPosition: member.imagePosition }}
                 />
               </div>
 
-              {/* Content */}
-              <div className="p-6">
-                <h3 className="font-heading text-lg text-primary">
+              {/* Content - compact on mobile */}
+              <div className="p-3 md:p-6">
+                <h3 className="font-heading text-sm md:text-lg text-primary leading-tight">
                   {member.name}
                 </h3>
-                <p className="font-body text-accent text-sm mt-1">
+                <p className="font-body text-accent text-xs md:text-sm mt-1">
                   {member.specialty}
                 </p>
-                <p className="font-body text-foreground/50 text-xs mt-1">
+                <p className="font-body text-foreground/50 text-[10px] md:text-xs mt-1">
                   {member.cro}
                 </p>
-                <p className="font-body text-foreground/70 text-sm mt-3 leading-relaxed">
+                <p className="hidden md:block font-body text-foreground/70 text-sm mt-3 leading-relaxed">
                   {member.bio}
                 </p>
               </div>
-            </div>)}
+            </div>
+          ))}
         </div>
       </div>
-      
+
       {/* Wave Decoration */}
       <WaveDecoration variant="bottom" color="secondary" className="opacity-30" />
-    </section>;
+    </section>
+  );
 };
+
 export default TeamSection;
