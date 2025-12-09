@@ -4,14 +4,6 @@ import { Button } from "@/components/ui/button";
 
 const testimonials = [
   {
-    name: "Ana Lucia Gitahy",
-    text: "Ótima",
-    rating: 5,
-    date: "Há 5 dias",
-    initial: "A",
-    avatarColor: "bg-pink-500",
-  },
-  {
     name: "Anderson",
     text: "Ambiente familiar e aconchegante, profissionais competentes e atenciosos. Adorei a clínica!",
     rating: 5,
