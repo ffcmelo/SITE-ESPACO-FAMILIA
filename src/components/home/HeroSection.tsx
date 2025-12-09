@@ -75,7 +75,7 @@ const HeroSection = () => {
 
   return (
     <section 
-      className="relative h-[50vh] md:h-[70vh] min-h-[400px] flex items-center justify-center overflow-hidden"
+      className="relative h-[60vh] md:h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -90,6 +90,8 @@ const HeroSection = () => {
               <img
                 src={image.src}
                 alt={image.alt}
+                width={1920}
+                height={1080}
                 className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
                 loading={index === 0 ? "eager" : "lazy"}
               />
@@ -104,44 +106,44 @@ const HeroSection = () => {
       {/* Navigation Arrows */}
       <button
         onClick={scrollPrev}
-        className="absolute left-4 md:left-8 z-20 w-10 h-10 md:w-12 md:h-12 rounded-full bg-primary-foreground/20 backdrop-blur-sm flex items-center justify-center hover:bg-primary-foreground/30 transition-colors"
+        className="absolute left-3 md:left-8 z-20 w-12 h-12 rounded-full bg-primary-foreground/20 backdrop-blur-sm flex items-center justify-center hover:bg-primary-foreground/30 transition-colors"
         aria-label="Imagem anterior"
       >
-        <ChevronLeft className="w-5 h-5 md:w-6 md:h-6 text-primary-foreground" />
+        <ChevronLeft className="w-6 h-6 text-primary-foreground" />
       </button>
       <button
         onClick={scrollNext}
-        className="absolute right-4 md:right-8 z-20 w-10 h-10 md:w-12 md:h-12 rounded-full bg-primary-foreground/20 backdrop-blur-sm flex items-center justify-center hover:bg-primary-foreground/30 transition-colors"
+        className="absolute right-3 md:right-8 z-20 w-12 h-12 rounded-full bg-primary-foreground/20 backdrop-blur-sm flex items-center justify-center hover:bg-primary-foreground/30 transition-colors"
         aria-label="Próxima imagem"
       >
-        <ChevronRight className="w-5 h-5 md:w-6 md:h-6 text-primary-foreground" />
+        <ChevronRight className="w-6 h-6 text-primary-foreground" />
       </button>
 
       {/* Content with Glass Effect */}
       <div className="relative z-10 container mx-auto px-4 text-center">
-        <div className="max-w-4xl mx-auto space-y-8 backdrop-blur-md bg-white/10 border border-white/20 rounded-3xl p-8 md:p-12 shadow-2xl">
-          <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-primary-foreground leading-tight animate-fade-in drop-shadow-lg">
+        <div className="max-w-4xl mx-auto space-y-5 md:space-y-8 backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl md:rounded-3xl p-5 md:p-12 shadow-2xl">
+          <h1 className="font-heading text-2xl md:text-5xl lg:text-6xl text-primary-foreground leading-tight animate-fade-in drop-shadow-lg">
             Seu sorriso merece o{" "}
             <span className="text-secondary drop-shadow-md">melhor cuidado</span>
           </h1>
           <p
-            className="font-body text-lg md:text-xl text-primary-foreground/95 max-w-2xl mx-auto animate-fade-in drop-shadow-md"
+            className="font-body text-sm md:text-xl text-primary-foreground/95 max-w-2xl mx-auto animate-fade-in drop-shadow-md"
             style={{ animationDelay: "0.2s" }}
           >
             Odontologia humanizada com tecnologia de ponta para transformar seu
             sorriso e sua qualidade de vida.
           </p>
           <div
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in"
+            className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center items-center animate-fade-in"
             style={{ animationDelay: "0.4s" }}
           >
-            <Button variant="hero" size="xl" asChild>
+            <Button variant="hero" size="lg" className="w-full sm:w-auto" asChild>
               <a href="#contato">Agendar Consulta</a>
             </Button>
             <Button
               variant="outline"
               size="lg"
-              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary backdrop-blur-sm"
+              className="w-full sm:w-auto border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary backdrop-blur-sm"
               asChild
             >
               <a href="#diferenciais">Conheça a Clínica</a>
@@ -151,12 +153,12 @@ const HeroSection = () => {
       </div>
 
       {/* Dots Navigation */}
-      <div className="absolute bottom-20 md:bottom-24 left-1/2 -translate-x-1/2 z-10 flex gap-2">
+      <div className="absolute bottom-16 md:bottom-24 left-1/2 -translate-x-1/2 z-10 flex gap-2">
         {heroImages.map((_, index) => (
           <button
             key={index}
             onClick={() => scrollTo(index)}
-            className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
+            className={`w-3 h-3 rounded-full transition-all duration-300 min-w-[12px] min-h-[12px] ${
               index === selectedIndex
                 ? "bg-secondary w-8"
                 : "bg-primary-foreground/50 hover:bg-primary-foreground/70"
@@ -166,8 +168,8 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-float z-10">
+      {/* Scroll Indicator - hidden on mobile */}
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 animate-float z-10 hidden md:block">
         <div className="w-6 h-10 border-2 border-primary-foreground/50 rounded-full flex justify-center pt-2">
           <div className="w-1.5 h-3 bg-primary-foreground/50 rounded-full animate-pulse" />
         </div>

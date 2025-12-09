@@ -20,11 +20,11 @@ const buttonVariants = cva(
         accent: "bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg",
       },
       size: {
-        default: "h-11 px-6 py-2",
-        sm: "h-9 rounded-md px-4",
-        lg: "h-14 rounded-xl px-8 text-base",
-        xl: "h-16 rounded-xl px-10 text-lg",
-        icon: "h-10 w-10",
+        default: "h-12 px-6 py-3 min-h-[48px]",
+        sm: "h-10 rounded-md px-4 min-h-[40px]",
+        lg: "h-14 rounded-xl px-8 text-base min-h-[56px]",
+        xl: "h-16 rounded-xl px-10 text-lg min-h-[64px]",
+        icon: "h-12 w-12 min-h-[48px] min-w-[48px]",
       },
     },
     defaultVariants: {

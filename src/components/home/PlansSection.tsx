@@ -41,19 +41,19 @@ const plans = [
 
 const PlansSection = () => {
   return (
-    <section id="planos" className="py-20 bg-primary relative overflow-hidden">
+    <section id="planos" className="py-12 md:py-20 bg-primary relative overflow-hidden">
       <WaveDecoration variant="top" color="background" />
       
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
-        <div className="text-center mb-16">
-          <span className="inline-block bg-accent/20 text-accent-foreground px-4 py-2 rounded-full text-sm font-body font-semibold mb-4">
+        <div className="text-center mb-8 md:mb-16">
+          <span className="inline-block bg-accent/20 text-accent-foreground px-4 py-2 rounded-full text-sm font-body font-semibold mb-3 md:mb-4">
             Plano Odontológico Próprio
           </span>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold text-primary-foreground mb-4">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold text-primary-foreground mb-3 md:mb-4">
             Nossos Planos
           </h2>
-          <p className="font-body text-primary-foreground/80 max-w-2xl mx-auto text-lg">
+          <p className="font-body text-primary-foreground/80 max-w-2xl mx-auto text-base md:text-lg">
             Cuide da saúde bucal de toda a família com nossos planos exclusivos. 
             Atendimento de qualidade com preços acessíveis.
           </p>
@@ -131,7 +131,7 @@ const PlansSection = () => {
 
         {/* Mobile Plans Accordion */}
         <div className="md:hidden max-w-lg mx-auto">
-          <Accordion type="single" collapsible className="space-y-3">
+          <Accordion type="single" collapsible className="space-y-2">
             {plans.map((plan, index) => (
               <AccordionItem
                 key={plan.name}
@@ -148,8 +148,8 @@ const PlansSection = () => {
                   </div>
                 )}
                 
-                <AccordionTrigger className="px-5 py-4 hover:no-underline [&[data-state=open]>svg]:rotate-180">
-                  <div className="flex items-center gap-4 w-full">
+                <AccordionTrigger className="px-4 py-4 min-h-[64px] hover:no-underline [&[data-state=open]>svg]:rotate-180">
+                  <div className="flex items-center gap-3 w-full">
                     <div className={`w-12 h-12 ${plan.color} rounded-xl flex items-center justify-center flex-shrink-0`}>
                       <plan.icon className="w-6 h-6 text-primary-foreground" />
                     </div>
@@ -165,7 +165,7 @@ const PlansSection = () => {
                   </div>
                 </AccordionTrigger>
                 
-                <AccordionContent className="px-5 pb-5">
+                <AccordionContent className="px-4 pb-4">
                   <div className="pt-2 border-t border-border/50">
                     <span className="inline-block bg-muted text-muted-foreground px-3 py-1 rounded-full text-xs font-body mb-3">
                       {plan.target}
@@ -176,6 +176,7 @@ const PlansSection = () => {
                     <Button 
                       variant={plan.popular ? "default" : "outline"} 
                       className="w-full"
+                      size="lg"
                       asChild
                     >
                       <a 
