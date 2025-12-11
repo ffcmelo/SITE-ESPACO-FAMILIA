@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Logo & Description */}
           <div className="space-y-4">
-            <div className="bg-background rounded-lg p-3 inline-block">
+            <div className="inline-block">
               <img src={logoColor} alt="Clínica Espaço Família" className="h-20 w-auto" />
             </div>
             <p className="font-body text-primary-foreground/80 text-sm leading-relaxed">
