@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, Phone } from "lucide-react";
+import { Menu, X, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import logoHorizontal from "@/assets/logo-horizontal.png";
@@ -100,8 +100,17 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Desktop CTA */}
+          {/* Navegação Desktop */}
           <div className="hidden lg:flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/clinicaespacofamilia/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center hover:bg-accent transition-colors"
+              aria-label="Instagram"
+            >
+              <Instagram className="w-5 h-5 text-primary" />
+            </a>
             <Button variant="default" asChild>
               <a href="#contato" onClick={(e) => handleNavClick(e, "/#contato")}>
                 Agendar Consulta
@@ -123,7 +132,7 @@ const Header = () => {
           </button>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Menu Mobile */}
         {isMenuOpen && (
           <div className="lg:hidden bg-background rounded-lg shadow-xl mb-4 p-4 animate-fade-in">
             <nav className="flex flex-col gap-1">
@@ -137,7 +146,19 @@ const Header = () => {
                   {link.label}
                 </Link>
               ))}
-              <Button variant="default" className="mt-3" asChild>
+              <div className="flex gap-2">
+                <a
+                  href="https://www.instagram.com/clinicaespacofamilia/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full h-12 rounded-lg bg-secondary/20 flex items-center justify-center hover:bg-secondary/30 transition-colors"
+                  aria-label="Instagram"
+                >
+                  <Instagram className="w-5 h-5 text-primary" />
+                  <span className="ml-2 font-body text-primary font-medium">Instagram</span>
+                </a>
+              </div>
+              <Button variant="default" className="mt-2" asChild>
                 <a href="#contato" onClick={(e) => handleNavClick(e, "/#contato")}>
                   Agendar Consulta
                 </a>

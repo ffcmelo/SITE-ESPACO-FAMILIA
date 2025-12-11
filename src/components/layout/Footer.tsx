@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
-import { MapPin, Phone, Mail, Clock, Instagram, Linkedin } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Instagram } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
+
 const Footer = () => {
-  return <footer className="bg-primary text-primary-foreground">
+  return (
+    <footer className="bg-primary text-primary-foreground">
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Logo & Description */}
@@ -14,19 +16,19 @@ const Footer = () => {
               Cuidando do sorriso da sua família com carinho, dedicação e tecnologia de ponta.
             </p>
             <div className="flex gap-4 pt-4">
-              <a 
-                href="https://www.instagram.com/clinicaespacofamilia/" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="w-14 h-14 rounded-full bg-gradient-to-br from-[#f09433] via-[#e6683c] to-[#bc1888] flex items-center justify-center shadow-lg hover:scale-110 transition-all duration-300" 
+              <a
+                href="https://www.instagram.com/clinicaespacofamilia/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-14 h-14 rounded-full bg-secondary flex items-center justify-center shadow-lg hover:bg-white hover:scale-110 transition-all duration-300"
                 aria-label="Instagram @clinicaespacofamilia"
               >
-                <Instagram className="w-7 h-7 text-white" />
+                <Instagram className="w-7 h-7 text-primary" />
               </a>
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Links Rápidos */}
           <div className="space-y-4">
             <h4 className="font-heading text-lg">Links Rápidos</h4>
             <nav className="flex flex-col gap-3">
@@ -48,7 +50,7 @@ const Footer = () => {
             </nav>
           </div>
 
-          {/* Contact Info */}
+          {/* Contato */}
           <div className="space-y-4">
             <h4 className="font-heading text-lg">Contato</h4>
             <div className="space-y-4">
@@ -77,7 +79,7 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Hours */}
+          {/* Horário de Funcionamento */}
           <div className="space-y-4">
             <h4 className="font-heading text-lg">Horário de Funcionamento</h4>
             <div className="space-y-3">
@@ -99,21 +101,29 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Map */}
+        {/* Mapa */}
         <div className="mt-12 rounded-xl overflow-hidden h-64">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.8!2d-43.5614!3d-22.9023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be1f0e8f8f8f8f%3A0x8f8f8f8f8f8f8f8f!2sRua%20Agostinho%20Coelho%2C%2099%20-%20Campo%20Grande%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2023050-290!5e0!3m2!1spt-BR!2sbr!4v1701700000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style={{
-          border: 0
-        }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Localização da Clínica Espaço Família"></iframe>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.8!2d-43.5614!3d-22.9023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be1f0e8f8f8f8f%3A0x8f8f8f8f8f8f8f8f!2sRua%20Agostinho%20Coelho%2C%2099%20-%20Campo%20Grande%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2023050-290!5e0!3m2!1spt-BR!2sbr!4v1701700000000!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Localização da Clínica Espaço Família"
+          ></iframe>
         </div>
 
         {/* Copyright */}
         <div className="mt-12 pt-8 border-t border-primary-foreground/20 text-center">
           <p className="font-body text-sm text-primary-foreground/60">
-            © {new Date().getFullYear()} Clínica Espaço Família. Todos os direitos
-            reservados.
+            © {new Date().getFullYear()} Clínica Espaço Família. Todos os direitos reservados.
           </p>
         </div>
       </div>
-    </footer>;
+    </footer>
+  );
 };
+
 export default Footer;

@@ -10,10 +10,24 @@ import TeamSection from "@/components/home/TeamSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import ContactSection from "@/components/home/ContactSection";
 import PaymentMethods from "@/components/shared/PaymentMethods";
+import SmileDecoration from "@/components/ui/SmileDecoration";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background relative overflow-x-hidden">
+      {/* Decorações de Sorriso no Fundo */}
+      <SmileDecoration
+        className="absolute top-32 left-[-20px] text-accent/10 -rotate-15 z-0"
+        size={200}
+      />
+      <SmileDecoration
+        className="absolute top-[800px] right-[-30px] text-secondary/10 rotate-12 z-0"
+        size={300}
+      />
+      <SmileDecoration
+        className="absolute top-[1600px] left-10 text-primary/5 -rotate-6 z-0"
+        size={150}
+      />
       <Header />
       <main>
         <HeroSection />

@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "5521999999999";
+  const phoneNumber = "552198730222";
   const message = encodeURIComponent(
     "Olá! Gostaria de agendar uma consulta."
   );
@@ -20,8 +20,8 @@ const WhatsAppButton = () => {
       </span>
 
       {/* Button */}
-      <div className="w-[55px] h-[55px] md:w-[60px] md:h-[60px] bg-whatsapp rounded-full flex items-center justify-center shadow-xl whatsapp-pulse hover:scale-110 transition-transform duration-300">
-        <MessageCircle className="w-7 h-7 md:w-8 md:h-8 text-white fill-white" />
+      <div className="w-[55px] h-[55px] md:w-[60px] md:h-[60px] bg-secondary rounded-full flex items-center justify-center shadow-xl whatsapp-pulse hover:bg-accent hover:scale-110 transition-transform duration-300">
+        <MessageCircle className="w-7 h-7 md:w-8 md:h-8 text-primary fill-primary" />
       </div>
     </a>
   );
