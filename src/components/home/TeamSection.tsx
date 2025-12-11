@@ -44,11 +44,11 @@ const TeamSection = () => {
     <section id="equipe" className="relative py-20 lg:py-32 bg-background overflow-hidden">
       {/* Decorações do Sorriso */}
       <SmileDecoration
-        className="absolute top-10 left-[15%] md:left-[25%] opacity-10 -rotate-12 z-0 grayscale"
+        className="absolute top-10 left-[15%] md:left-[25%] opacity-80 -rotate-12 z-0"
         size={180}
       />
       <SmileDecoration
-        className="absolute bottom-20 -left-10 md:left-10 opacity-10 rotate-45 z-0 grayscale"
+        className="absolute bottom-20 -left-10 md:left-10 opacity-80 rotate-45 z-0"
         size={250}
       />
 
