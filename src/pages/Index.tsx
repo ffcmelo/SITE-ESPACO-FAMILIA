@@ -17,15 +17,15 @@ const Index = () => {
     <div className="min-h-screen bg-background relative overflow-x-hidden">
       {/* Decorações de Sorriso no Fundo */}
       <SmileDecoration
-        className="absolute top-32 left-[-20px] text-accent/10 -rotate-15 z-0"
+        className="absolute top-32 left-[-20px] opacity-10 -rotate-15 z-0 grayscale"
         size={200}
       />
       <SmileDecoration
-        className="absolute top-[800px] right-[-30px] text-secondary/10 rotate-12 z-0"
+        className="absolute top-[800px] right-[-30px] opacity-10 rotate-12 z-0 grayscale"
         size={300}
       />
       <SmileDecoration
-        className="absolute top-[1600px] left-10 text-primary/5 -rotate-6 z-0"
+        className="absolute top-[1600px] left-10 opacity-5 -rotate-6 z-0"
         size={150}
       />
       <Header />
