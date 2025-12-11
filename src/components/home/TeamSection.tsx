@@ -1,6 +1,7 @@
 import WaveDecoration from "@/components/ui/WaveDecoration";
 import ceoPhoto from "@/assets/ceo-photo.jpg";
 import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
+import drRobertoPhoto from "@/assets/dr-roberto-photo.jpg";
 
 const team = [
   {
@@ -24,8 +25,8 @@ const team = [
     specialty: "Implantodontista",
     cro: "CRO-RJ 34567",
     bio: "Profissional com título de doutor em odontologia formado pelo IME, realizando com máxima excelência os implantes unitários e os protocolos.",
-    image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
-    imagePosition: "center 30%",
+    image: drRobertoPhoto,
+    imagePosition: "center 20%",
   },
   {
     name: "Dra. Ana Paula Lima",
