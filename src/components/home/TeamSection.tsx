@@ -23,7 +23,7 @@ const team = [
     name: "Dr. Roberto Hirsch",
     specialty: "Implantodontista",
     cro: "CRO-RJ 34567",
-    bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
+    bio: "Profissional com doutora em odontologia formado pelo IME, realizando com máxima excelência os implantes unitários e os protocolos.",
     image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
     imagePosition: "center 30%",
   },
