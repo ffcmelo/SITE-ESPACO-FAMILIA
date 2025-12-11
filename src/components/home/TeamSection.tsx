@@ -5,7 +5,7 @@ import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
 const team = [
   {
     name: "Dra. Fabiane Melo",
-    specialty: "Fundadora e Clinico Geral",
+    specialty: "Diretora e Administradora",
     cro: "CRO-RJ41529",
     bio: "Mais de 12 anos de experiência em liderança e gestão",
     image: ceoPhoto,
