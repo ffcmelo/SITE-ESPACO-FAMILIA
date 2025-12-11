@@ -7,7 +7,7 @@ const team = [
     name: "Dra. Fabiane Melo",
     specialty: "Diretora e Administradora",
     cro: "CRO-RJ41529",
-    bio: "Mais de 12 anos de experiência em liderança e gestão",
+    bio: "Mais de 12 anos de experiência em liderança e gestão na área odontológica.",
     image: ceoPhoto,
     imagePosition: "center 50%",
   },
