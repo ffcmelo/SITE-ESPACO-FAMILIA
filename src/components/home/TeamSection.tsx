@@ -20,7 +20,7 @@ const team = [
     imagePosition: "center 30%",
   },
   {
-    name: "Dr. Felipe Oliveira",
+    name: "Dr. Roberto Hirsch",
     specialty: "Endodontia",
     cro: "CRO-RJ 34567",
     bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
