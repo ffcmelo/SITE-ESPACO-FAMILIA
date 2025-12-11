@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { MapPin, Phone, Mail, Clock, Facebook, Instagram, Linkedin } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Instagram, Linkedin } from "lucide-react";
 import logoVertical from "@/assets/logo-vertical.png";
 const Footer = () => {
   return <footer className="bg-primary text-primary-foreground">
@@ -14,15 +14,11 @@ const Footer = () => {
               Cuidando do sorriso da sua família com carinho, dedicação e tecnologia de ponta.
             </p>
             <div className="flex gap-4 pt-4">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-secondary hover:text-secondary-foreground transition-all duration-300" aria-label="Facebook">
-                <Facebook className="w-5 h-5" />
-              </a>
+              
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-secondary hover:text-secondary-foreground transition-all duration-300" aria-label="Instagram">
                 <Instagram className="w-5 h-5" />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-secondary hover:text-secondary-foreground transition-all duration-300" aria-label="LinkedIn">
-                <Linkedin className="w-5 h-5" />
-              </a>
+              
             </div>
           </div>
 
