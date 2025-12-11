@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { MapPin, Phone, Mail, Clock, Instagram } from "lucide-react";
-import logoVertical from "@/assets/logo-vertical.png";
+import logoColor from "@/assets/logo-header-color.png";
 
 const Footer = () => {
   return (
@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Logo & Description */}
           <div className="space-y-4">
             <div className="bg-background rounded-lg p-3 inline-block">
-              <img src={logoVertical} alt="Clínica Espaço Família" className="h-20 w-auto" />
+              <img src={logoColor} alt="Clínica Espaço Família" className="h-20 w-auto" />
             </div>
             <p className="font-body text-primary-foreground/80 text-sm leading-relaxed">
               Cuidando do sorriso da sua família com carinho, dedicação e tecnologia de ponta.

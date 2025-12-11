@@ -3,7 +3,8 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import logoHorizontal from "@/assets/logo-horizontal.png";
+import logoBlack from "@/assets/logo-header-black.png";
+import logoColor from "@/assets/logo-header-color.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -74,9 +75,12 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex-shrink-0">
-            <div className="bg-background/90 backdrop-blur-sm rounded-lg px-2 py-1.5 md:px-3 md:py-2">
+            <div className={cn(
+              "transition-all duration-300 rounded-lg px-2 py-1.5 md:px-3 md:py-2",
+              isScrolled ? "bg-transparent" : "bg-background/90 backdrop-blur-sm"
+            )}>
               <img
-                src={logoHorizontal}
+                src={isScrolled ? logoColor : logoBlack}
                 alt="Espaço Família"
                 className="h-10 md:h-14 w-auto"
               />
