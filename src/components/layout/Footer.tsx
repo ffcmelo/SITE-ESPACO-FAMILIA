@@ -14,11 +14,15 @@ const Footer = () => {
               Cuidando do sorriso da sua família com carinho, dedicação e tecnologia de ponta.
             </p>
             <div className="flex gap-4 pt-4">
-              
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-secondary hover:text-secondary-foreground transition-all duration-300" aria-label="Instagram">
-                <Instagram className="w-5 h-5" />
+              <a 
+                href="https://www.instagram.com/clinicaespacofamilia/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="w-14 h-14 rounded-full bg-gradient-to-br from-[#f09433] via-[#e6683c] to-[#bc1888] flex items-center justify-center shadow-lg hover:scale-110 transition-all duration-300" 
+                aria-label="Instagram @clinicaespacofamilia"
+              >
+                <Instagram className="w-7 h-7 text-white" />
               </a>
-              
             </div>
           </div>
 
