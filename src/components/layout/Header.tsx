@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import logoBlack from "@/assets/logo-header-black.png";
+import logoWhite from "@/assets/logo-white.png";
 import logoColor from "@/assets/logo-header-color.png";
 
 const Header = () => {
@@ -77,10 +77,10 @@ const Header = () => {
           <Link to="/" className="flex-shrink-0">
             <div className={cn(
               "transition-all duration-300 rounded-lg px-2 py-1.5 md:px-3 md:py-2",
-              isScrolled ? "bg-transparent" : "bg-background/90 backdrop-blur-sm"
+              isScrolled ? "bg-transparent" : "bg-transparent"
             )}>
               <img
-                src={isScrolled ? logoColor : logoBlack}
+                src={isScrolled ? logoColor : logoWhite}
                 alt="Espaço Família"
                 className="h-10 md:h-14 w-auto"
               />
