@@ -21,7 +21,7 @@ const team = [
   },
   {
     name: "Dr. Roberto Hirsch",
-    specialty: "Endodontia",
+    specialty: "Implantodontista",
     cro: "CRO-RJ 34567",
     bio: "Expert em tratamentos de canal com tecnologia microscópica de alta precisão.",
     image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80",
