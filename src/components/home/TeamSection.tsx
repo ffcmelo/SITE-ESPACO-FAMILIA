@@ -1,4 +1,5 @@
 import WaveDecoration from "@/components/ui/WaveDecoration";
+import SmileDecoration from "@/components/ui/SmileDecoration";
 import ceoPhoto from "@/assets/ceo-photo.jpg";
 import drRicardoPhoto from "@/assets/dr-ricardo-photo.jpg";
 import drRobertoPhoto from "@/assets/dr-roberto-photo.jpg";
@@ -40,8 +41,18 @@ const team = [
 
 const TeamSection = () => {
   return (
-    <section id="equipe" className="relative py-20 lg:py-32 bg-background">
-      <div className="container mx-auto px-4">
+    <section id="equipe" className="relative py-20 lg:py-32 bg-background overflow-hidden">
+      {/* Decorações do Sorriso */}
+      <SmileDecoration
+        className="absolute top-10 left-[15%] md:left-[25%] opacity-10 -rotate-12 z-0 grayscale"
+        size={180}
+      />
+      <SmileDecoration
+        className="absolute bottom-20 -left-10 md:left-10 opacity-10 rotate-45 z-0 grayscale"
+        size={250}
+      />
+
+      <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h2 className="font-heading text-3xl md:text-4xl text-primary mb-4">
