@@ -43,14 +43,12 @@ const TeamSection = () => {
   return (
     <section id="equipe" className="relative py-20 lg:py-32 bg-background overflow-hidden">
       {/* Decorações do Sorriso */}
-      <SmileDecoration
-        className="absolute top-10 left-[15%] md:left-[25%] opacity-80 -rotate-12 z-0"
-        size={180}
-      />
-      <SmileDecoration
-        className="absolute bottom-20 -left-10 md:left-10 opacity-80 rotate-45 z-0"
-        size={250}
-      />
+      <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-20">
+        <SmileDecoration
+          className="opacity-80 mix-blend-multiply w-[120%] h-auto max-w-none"
+          size="100%"
+        />
+      </div>
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
