@@ -19,7 +19,7 @@ const ContactSection = () => {
           <Button
             size="lg"
             className="h-14 px-8 text-lg gap-2 bg-secondary hover:bg-secondary/90 text-primary"
-            onClick={() => window.open("https://wa.me/552198730222?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.", "_blank")}
+            onClick={() => window.open("https://wa.me/5521987302222?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta.", "_blank")}
           >
             <Send className="w-5 h-5" />
             Agendar pelo WhatsApp

@@ -1,7 +1,7 @@
 import { MessageCircle } from "lucide-react";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "552198730222";
+  const phoneNumber = "5521987302222";
   const message = encodeURIComponent(
     "Olá! Gostaria de agendar uma consulta."
   );
